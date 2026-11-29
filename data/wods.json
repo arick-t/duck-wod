@@ -1,11 +1,59 @@
 {
-  "last_updated": "2026-11-28T12:31:39.115761",
+  "last_updated": "2026-11-29T12:45:27.697299",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-11-29",
+          "sections": [
+            {
+              "title": "mobility 3min",
+              "lines": [
+                "1:00 each",
+                "hand walk",
+                "lat stretch",
+                "instep rotation"
+              ]
+            },
+            {
+              "title": "warm up 6min",
+              "lines": [
+                "30sec on / 15sec off x2 rounds",
+                "1. prone snow angels",
+                "2. row",
+                "3. hollow hold",
+                "4. side lunges"
+              ]
+            },
+            {
+              "title": "conditioning 35min",
+              "lines": [
+                "emom 35min (7 rounds)",
+                "1. 4-6 wall walks",
+                "2. 10-15cal row",
+                "3. 6-8 strict toes to bar",
+                "4. 10-16 goblet cossack squats",
+                "5. rest",
+                "Sunday Endurance for Open Gym",
+                "bike, ski or row",
+                "6 rounds",
+                "for calories",
+                "30sec on / 30sec rest",
+                "2:00 rest",
+                "6 rounds",
+                "for calories",
+                "20sec on / 40sec rest",
+                "Damijan",
+                "140cal 🫣",
+                "29. November 2026, 10:27"
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-11-29/"
+        },
         {
           "date": "2026-11-28",
           "sections": [
@@ -562,51 +610,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-11-16/"
-        },
-        {
-          "date": "2026-11-15",
-          "sections": [
-            {
-              "title": "mobility 3min",
-              "lines": [
-                "1:00 each",
-                "90/90 hip rotation",
-                "lat stretch",
-                "scorpions"
-              ]
-            },
-            {
-              "title": "warm up 6min",
-              "lines": [
-                "30sec on / 15sec off x2 rounds",
-                "1. scap. push ups",
-                "2. bike/ski",
-                "3. ring rows",
-                "4. reverse lunges"
-              ]
-            },
-            {
-              "title": "conditioning 35min",
-              "lines": [
-                "emom 35min (7 rounds)",
-                "1. 10-15 hand release push ups",
-                "2. 10-15cal bike/ski",
-                "3. 6-8 strict pull ups",
-                "4. 12-16 cossack squats",
-                "5. rest",
-                "Sunday Endurance for Open Gym",
-                "3 rounds (rpe 8-9)",
-                "18/14cal bike",
-                "0:30 rest",
-                "12/9cal bike",
-                "1:00 rest",
-                "6/5cal bike",
-                "1:30 rest",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-11-15/"
         }
       ]
     },
@@ -616,18 +619,29 @@
       "url": "https://www.crossfit.com/",
       "wods": [
         {
+          "date": "2026-11-29",
+          "sections": [
+            {
+              "title": "Workout",
+              "lines": [
+                "Rest Day",
+                "Choose Rest Before Rest Chooses You: A CrossFit Guide to Recovery",
+                "Training drives your fitness, but recovery is what lets that training pay off. Learn the difference between rest and recovery, how sleep, nutrition, and stress affect your progress, and the simple markers that tell you when to back off. Skip the ice baths and expensive gadgets and master the fundamentals that matter most.",
+                "View the CrossFit map"
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261129"
+        },
+        {
           "date": "2026-11-28",
           "sections": [
             {
               "title": "Workout",
               "lines": [
-                "On a 12-minute clock, complete 4 rounds of:",
-                "12/15-calorie row",
-                "50-foot dumbbell front rack walking lunges",
-                "Max calories on the rower with remaining time",
-                "â 35-lb dumbbells",
-                "â 50-lb dumbbells",
-                "Post total calories to comments."
+                "Saturday",
+                "261128",
+                "Learn the Movement â"
               ]
             }
           ],
@@ -637,20 +651,11 @@
           "date": "2026-11-27",
           "sections": [
             {
-              "title": "For time:",
+              "title": "Workout",
               "lines": [
-                "100 double-unders",
-                "7 barbell complexes",
-                "25 toes-to-bars",
-                "7 barbell complexes",
-                "25 toes-to-bars",
-                "7 barbell complexes",
-                "100 double-unders",
-                "The barbell complex is 1 power clean + 1 front squat + 1 push press + 1 thruster.",
-                "All complex sets must be unbroken.",
-                "â 75-lb barbell",
-                "â 115-lb barbell",
-                "Post time to comments."
+                "Friday",
+                "261127",
+                "Learn the Movement â"
               ]
             }
           ],
@@ -691,9 +696,17 @@
             {
               "title": "Workout",
               "lines": [
-                "Tuesday",
-                "261124",
-                "CrossFit Hero and Tribute Workouts â"
+                "Owen"
+              ]
+            },
+            {
+              "title": "5 rounds for time of:",
+              "lines": [
+                "24 back squats",
+                "800-meter run",
+                "â Bodyweight",
+                "â Bodyweight",
+                "Post time to comments."
               ]
             }
           ],
@@ -749,11 +762,20 @@
           "date": "2026-11-18",
           "sections": [
             {
-              "title": "Workout",
+              "title": "For time:",
               "lines": [
-                "Wednesday",
-                "261118",
-                "Drill the Movement â"
+                "21 box jumps",
+                "800-meter run",
+                "21 hang power cleans, weight 1",
+                "15 box jumps",
+                "800-meter run",
+                "15 hang power cleans, weight 2",
+                "9 box jumps",
+                "800-meter run",
+                "9 hang power cleans, weight 3",
+                "â 95/105/125 lb and a 24-inch box",
+                "â 135/155/185 lb and a 30-inch box",
+                "Post time to comments."
               ]
             }
           ],
