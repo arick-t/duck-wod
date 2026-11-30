@@ -1,11 +1,54 @@
 {
-  "last_updated": "2026-11-29T12:45:27.697299",
+  "last_updated": "2026-11-30T14:41:20.064747",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-11-30",
+          "sections": [
+            {
+              "title": "mobility 4min",
+              "lines": [
+                "1:00 each",
+                "sumo squat stretch",
+                "lat stretch",
+                "scorpions",
+                "instep rotation"
+              ]
+            },
+            {
+              "title": "warm up 6min",
+              "lines": [
+                "40sec on / 20sec off x 6",
+                "1. shoulder taps (push up position)",
+                "2. ring rows",
+                "3. air squats"
+              ]
+            },
+            {
+              "title": "skill 10min",
+              "lines": [
+                "rope climb"
+              ]
+            },
+            {
+              "title": "conditioning 17min",
+              "lines": [
+                "for time",
+                "10 rounds",
+                "2/1 rope climbs",
+                "4 handstand push ups",
+                "6 double db front squats 2x22,5/15kg",
+                "muscular endurance",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-11-30/"
+        },
         {
           "date": "2026-11-29",
           "sections": [
@@ -563,53 +606,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-11-17/"
-        },
-        {
-          "date": "2026-11-16",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "myleo",
-                "BRING A FRIEND DAY",
-                "TOGETHER IS BETTER!"
-              ]
-            },
-            {
-              "title": "mobility 4min",
-              "lines": [
-                "1:00 each",
-                "hand walk",
-                "lat stretch",
-                "calf stretch",
-                "instep rotation"
-              ]
-            },
-            {
-              "title": "warm up 4min",
-              "lines": [
-                "40sec on / 20sec off x 4",
-                "1. shoulder taps (push up position)",
-                "2. box step ups",
-                "3. prisoner good mornings",
-                "4. bike"
-              ]
-            },
-            {
-              "title": "conditioning 20min",
-              "lines": [
-                "4 rounds for total reps",
-                "1:00 wall walks",
-                "1:00 box jumps 60/50cm",
-                "1:00 kb swings 24/16kg",
-                "1:00 cal bike",
-                "1:00 rest",
-                "aerobic power",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-11-16/"
         }
       ]
     },
@@ -618,6 +614,20 @@
       "name": "CrossFit.com",
       "url": "https://www.crossfit.com/",
       "wods": [
+        {
+          "date": "2026-11-30",
+          "sections": [
+            {
+              "title": "Workout",
+              "lines": [
+                "Monday",
+                "261130",
+                "Learn the Movement â"
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261130"
+        },
         {
           "date": "2026-11-29",
           "sections": [
@@ -639,9 +649,13 @@
             {
               "title": "Workout",
               "lines": [
-                "Saturday",
-                "261128",
-                "Learn the Movement â"
+                "On a 12-minute clock, complete 4 rounds of:",
+                "12/15-calorie row",
+                "50-foot dumbbell front rack walking lunges",
+                "Max calories on the rower with remaining time",
+                "â 35-lb dumbbells",
+                "â 50-lb dumbbells",
+                "Post total calories to comments."
               ]
             }
           ],
@@ -680,11 +694,15 @@
           "date": "2026-11-25",
           "sections": [
             {
-              "title": "Workout",
+              "title": "For time:",
               "lines": [
-                "Wednesday",
-                "261125",
-                "See Course Photos â"
+                "15 bar muscle-ups",
+                "45 burpees",
+                "12 bar muscle-ups",
+                "36 burpees",
+                "9 bar muscle-ups",
+                "27 burpees",
+                "Post time to comments."
               ]
             }
           ],
@@ -718,13 +736,9 @@
             {
               "title": "Workout",
               "lines": [
-                "Power snatch 3-3-3-3-3-3-3 reps",
-                "Compare to",
-                "240312",
-                "and similar",
-                "260930",
-                ".",
-                "Post loads to comments."
+                "Monday",
+                "261123",
+                "Learn the Movement â"
               ]
             }
           ],
@@ -734,11 +748,14 @@
           "date": "2026-11-21",
           "sections": [
             {
-              "title": "Workout",
+              "title": "3 rounds for time of:",
               "lines": [
-                "Saturday",
-                "261121",
-                "Learn the Movement â"
+                "500-meter row",
+                "200-meter suitcase carry",
+                "15 GHD sit-ups",
+                "â 35-lb dumbbell",
+                "â 50-lb dumbbell",
+                "Post time to comments."
               ]
             }
           ],
@@ -762,20 +779,11 @@
           "date": "2026-11-18",
           "sections": [
             {
-              "title": "For time:",
+              "title": "Workout",
               "lines": [
-                "21 box jumps",
-                "800-meter run",
-                "21 hang power cleans, weight 1",
-                "15 box jumps",
-                "800-meter run",
-                "15 hang power cleans, weight 2",
-                "9 box jumps",
-                "800-meter run",
-                "9 hang power cleans, weight 3",
-                "â 95/105/125 lb and a 24-inch box",
-                "â 135/155/185 lb and a 30-inch box",
-                "Post time to comments."
+                "Wednesday",
+                "261118",
+                "Drill the Movement â"
               ]
             }
           ],
@@ -794,20 +802,6 @@
             }
           ],
           "url": "https://www.crossfit.com/261117"
-        },
-        {
-          "date": "2026-11-16",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "Monday",
-                "261116",
-                "Learn the Movement â"
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261116"
         }
       ]
     }
