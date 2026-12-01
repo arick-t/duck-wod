@@ -1,11 +1,57 @@
 {
-  "last_updated": "2026-11-30T14:41:20.064747",
+  "last_updated": "2026-12-01T22:01:53.267398",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-12-01",
+          "sections": [
+            {
+              "title": "mobility 4min",
+              "lines": [
+                "samson stretch",
+                "hand walk",
+                "instep rotations",
+                "lying hip cross over"
+              ]
+            },
+            {
+              "title": "warm up 4min",
+              "lines": [
+                "amrap 4min",
+                "10 prone snow angels",
+                "10 good mornings",
+                "20 single unders"
+              ]
+            },
+            {
+              "title": "hang power snatch 9min",
+              "lines": [
+                "on every 1:30 x 6 sets",
+                "1 hang high pull",
+                "1 hang power snatch",
+                "(build in weight)",
+                "explosive power"
+              ]
+            },
+            {
+              "title": "conditioning 14min",
+              "lines": [
+                "for time",
+                "6 rounds",
+                "6 hang power snatches 50/35kg",
+                "50 double unders",
+                "on every 2:00 (starting at 0:00) 6 burpees over the bar",
+                "aerobic power",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-12-01/"
+        },
         {
           "date": "2026-11-30",
           "sections": [
@@ -561,51 +607,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-11-18/"
-        },
-        {
-          "date": "2026-11-17",
-          "sections": [
-            {
-              "title": "mobility 4min",
-              "lines": [
-                "1:00 each",
-                "sumo squat stretch",
-                "lat stretch",
-                "seated pike stretch",
-                "thoracic rotations"
-              ]
-            },
-            {
-              "title": "warm up 4min",
-              "lines": [
-                "amrap 4min",
-                "10 prone snow angels",
-                "10 straight leg sit ups",
-                "20sec deep squat hold"
-              ]
-            },
-            {
-              "title": "front squat 14min",
-              "lines": [
-                "3 sets",
-                "12-10-8 reps @rpe 8-9",
-                "hypertrophy"
-              ]
-            },
-            {
-              "title": "conditioning 17min",
-              "lines": [
-                "for time",
-                "21-18-15-12-9",
-                "toes to bar",
-                "thrusters 35/25kg",
-                "*15/12cal row after each round",
-                "lactate threshold & muscular endurance",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-11-17/"
         }
       ]
     },
@@ -615,14 +616,35 @@
       "url": "https://www.crossfit.com/",
       "wods": [
         {
+          "date": "2026-12-01",
+          "sections": [
+            {
+              "title": "For time:",
+              "lines": [
+                "1,600-meter run",
+                "10 rope climbs to 15 feet",
+                "Log three scores: run time, rope climb time, and total time.",
+                "Compare mile run time to",
+                "260727",
+                ".",
+                "Post scores and total time to comments."
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261201"
+        },
+        {
           "date": "2026-11-30",
           "sections": [
             {
-              "title": "Workout",
+              "title": "18-14-10-6 reps for time of:",
               "lines": [
-                "Monday",
-                "261130",
-                "Learn the Movement â"
+                "Single-leg squats",
+                "Dumbbell push presses",
+                "Perform 4 wall walks after each set.",
+                "â 35-lb dumbbells",
+                "â 50-lb dumbbells",
+                "Post time to comments."
               ]
             }
           ],
@@ -665,11 +687,20 @@
           "date": "2026-11-27",
           "sections": [
             {
-              "title": "Workout",
+              "title": "For time:",
               "lines": [
-                "Friday",
-                "261127",
-                "Learn the Movement â"
+                "100 double-unders",
+                "7 barbell complexes",
+                "25 toes-to-bars",
+                "7 barbell complexes",
+                "25 toes-to-bars",
+                "7 barbell complexes",
+                "100 double-unders",
+                "The barbell complex is 1 power clean + 1 front squat + 1 push press + 1 thruster.",
+                "All complex sets must be unbroken.",
+                "â 75-lb barbell",
+                "â 115-lb barbell",
+                "Post time to comments."
               ]
             }
           ],
@@ -748,14 +779,11 @@
           "date": "2026-11-21",
           "sections": [
             {
-              "title": "3 rounds for time of:",
+              "title": "Workout",
               "lines": [
-                "500-meter row",
-                "200-meter suitcase carry",
-                "15 GHD sit-ups",
-                "â 35-lb dumbbell",
-                "â 50-lb dumbbell",
-                "Post time to comments."
+                "Saturday",
+                "261121",
+                "Learn the Movement â"
               ]
             }
           ],
@@ -788,20 +816,6 @@
             }
           ],
           "url": "https://www.crossfit.com/261118"
-        },
-        {
-          "date": "2026-11-17",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "Tuesday",
-                "261117",
-                "See Course Photos â"
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261117"
         }
       ]
     }
