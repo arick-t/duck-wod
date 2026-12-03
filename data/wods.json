@@ -1,11 +1,91 @@
 {
-  "last_updated": "2026-12-01T22:01:53.267398",
+  "last_updated": "2026-12-03T03:16:07.037810",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-12-03",
+          "sections": [
+            {
+              "title": "mobility 3min",
+              "lines": [
+                "1:00 each",
+                "hand walk",
+                "lat stretch",
+                "lying hip cross over"
+              ]
+            },
+            {
+              "title": "warm up 4min",
+              "lines": [
+                "amrap 4min",
+                "10 db deadlifts",
+                "10 ring rows",
+                "30sec plank hold"
+              ]
+            },
+            {
+              "title": "bent over row 14min",
+              "lines": [
+                "3-4 sets",
+                "8 barbell bent over rows",
+                "hypertrophy"
+              ]
+            },
+            {
+              "title": "conditioning 16min",
+              "lines": [
+                "amrap 16min",
+                "8 lanes db mixed carry",
+                "10 db plank rows",
+                "12 double db hang cleans",
+                "dumbbells: 2x22,5/15kg",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-12-03/"
+        },
+        {
+          "date": "2026-12-02",
+          "sections": [
+            {
+              "title": "mobility 3min",
+              "lines": [
+                "1:00 each",
+                "hand walk",
+                "instep rotation",
+                "scorpions"
+              ]
+            },
+            {
+              "title": "warm up 6min",
+              "lines": [
+                "on every 1:00 x 6 rounds",
+                "1. 10 reverse lunges (remaining time ski)",
+                "2. 10 straight leg sit ups (remaining time row)",
+                "3. 10 push ups (remaining time bike)"
+              ]
+            },
+            {
+              "title": "conditioning 30min",
+              "lines": [
+                "for max reps",
+                "on every 10:00 x 3 rounds",
+                "1. 70/56cal ski into max front rack lunges 50/35kg",
+                "2. 70/56cal row into max toes to bar",
+                "3. 70/56cal bike into max db bench presses 2x22,5/15kg",
+                "score: total reps",
+                "aerobic capacity & muscular endurance",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-12-02/"
+        },
         {
           "date": "2026-12-01",
           "sections": [
@@ -512,101 +592,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-11-20/"
-        },
-        {
-          "date": "2026-11-19",
-          "sections": [
-            {
-              "title": "mobility 3min",
-              "lines": [
-                "1:00 each",
-                "instep rotation",
-                "scorpions",
-                "lat stretch"
-              ]
-            },
-            {
-              "title": "warm up 5min",
-              "lines": [
-                "on every 2:30 x 2 rounds",
-                "20sec hollow hold",
-                "10 prone snow angels",
-                "10 ring rows",
-                "*remaining time bike/ski"
-              ]
-            },
-            {
-              "title": "strict press 14min",
-              "lines": [
-                "3 sets",
-                "12-10-8 reps @rpe 7,5-8,5",
-                "hypertrophy"
-              ]
-            },
-            {
-              "title": "conditioning 13min",
-              "lines": [
-                "amrap 2:30min x 4 rounds",
-                "18 pull ups",
-                "6/6 single db push presses 25/17,5kg",
-                "max cal bike/ski",
-                "1min rest between rounds",
-                "aerobic power & muscular endurance",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-11-19/"
-        },
-        {
-          "date": "2026-11-18",
-          "sections": [
-            {
-              "title": "mobility 4min",
-              "lines": [
-                "1:00 each",
-                "hand walk",
-                "instep rotation",
-                "calf stretch",
-                "lat stretch"
-              ]
-            },
-            {
-              "title": "warm up 4min",
-              "lines": [
-                "amrap 4min",
-                "20 single unders",
-                "10 upright rows",
-                "10 elbow rotations"
-              ]
-            },
-            {
-              "title": "hang power clean 14min",
-              "lines": [
-                "on every 1:30 x 9 sets (3 waves)",
-                "1. 3 hang power cleans",
-                "2. 2 hang power cleans",
-                "3. 1 hang power clean",
-                "(finish every wave slightly heavier than the previous)",
-                "explosive power"
-              ]
-            },
-            {
-              "title": "conditioning 15min",
-              "lines": [
-                "for time",
-                "6 rounds",
-                "9 deadlifts",
-                "7 hang power cleans",
-                "50 double unders",
-                "barbell: 60/40kg",
-                "rx+: 70/50kg",
-                "power capacity",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-11-18/"
         }
       ]
     },
@@ -615,6 +600,37 @@
       "name": "CrossFit.com",
       "url": "https://www.crossfit.com/",
       "wods": [
+        {
+          "date": "2026-12-03",
+          "sections": [
+            {
+              "title": "Workout",
+              "lines": [
+                "Rest Day",
+                "Protein Maxxing: What the Research Actually Says",
+                "Protein coffee. Protein water. Even protein vodka. Meanwhile, longevity headlines warn that too much protein could shorten your life. So which is it? Learn what protein does in the body beyond building muscle, how much active adults really need, what the animal and observational studies can and can't tell us, and why the food your protein comes in matters as much as the grams on the label.",
+                "View the CrossFit map"
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261203"
+        },
+        {
+          "date": "2026-12-02",
+          "sections": [
+            {
+              "title": "Workout",
+              "lines": [
+                "Back squat 5-5-5-5-5 reps",
+                "Compare to",
+                "260619",
+                ".",
+                "Post loads to comments."
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261202"
+        },
         {
           "date": "2026-12-01",
           "sections": [
@@ -637,14 +653,11 @@
           "date": "2026-11-30",
           "sections": [
             {
-              "title": "18-14-10-6 reps for time of:",
+              "title": "Workout",
               "lines": [
-                "Single-leg squats",
-                "Dumbbell push presses",
-                "Perform 4 wall walks after each set.",
-                "â 35-lb dumbbells",
-                "â 50-lb dumbbells",
-                "Post time to comments."
+                "Monday",
+                "261130",
+                "Learn the Movement â"
               ]
             }
           ],
@@ -745,17 +758,9 @@
             {
               "title": "Workout",
               "lines": [
-                "Owen"
-              ]
-            },
-            {
-              "title": "5 rounds for time of:",
-              "lines": [
-                "24 back squats",
-                "800-meter run",
-                "â Bodyweight",
-                "â Bodyweight",
-                "Post time to comments."
+                "Tuesday",
+                "261124",
+                "CrossFit Hero and Tribute Workouts â"
               ]
             }
           ],
@@ -802,20 +807,6 @@
             }
           ],
           "url": "https://www.crossfit.com/261120"
-        },
-        {
-          "date": "2026-11-18",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "Wednesday",
-                "261118",
-                "Drill the Movement â"
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261118"
         }
       ]
     }
