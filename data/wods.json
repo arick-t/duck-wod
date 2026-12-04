@@ -1,11 +1,53 @@
 {
-  "last_updated": "2026-12-03T03:16:07.037810",
+  "last_updated": "2026-12-04T04:53:25.804445",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-12-04",
+          "sections": [
+            {
+              "title": "mobility 3min",
+              "lines": [
+                "1:00 each",
+                "hamstring stretch on box",
+                "calf stretch",
+                "elbow instep rotations"
+              ]
+            },
+            {
+              "title": "warm up 4min",
+              "lines": [
+                "amrap 4min",
+                "10 good mornings",
+                "10 squat jumps",
+                "200/175m row"
+              ]
+            },
+            {
+              "title": "deadlifts 15min",
+              "lines": [
+                "3 sets",
+                "5-5-max reps @72%"
+              ]
+            },
+            {
+              "title": "benchmark conditioning 15min",
+              "lines": [
+                "\"Christine\"",
+                "3 rounds for time",
+                "500/400m row",
+                "12 deadlifts @ bodyweight",
+                "21 box jumps 60/50cm",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-12-04/"
+        },
         {
           "date": "2026-12-03",
           "sections": [
@@ -43,7 +85,9 @@
                 "10 db plank rows",
                 "12 double db hang cleans",
                 "dumbbells: 2x22,5/15kg",
-                "Bisher hat noch niemand einen Score veröffentlicht."
+                "Danie",
+                "4 rounds + 23 (20kg db) 😅",
+                "3. December 2026, 19:24"
               ]
             }
           ],
@@ -547,51 +591,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-11-21/"
-        },
-        {
-          "date": "2026-11-20",
-          "sections": [
-            {
-              "title": "mobility 3min",
-              "lines": [
-                "1:00 each",
-                "hand walk",
-                "instep rotation",
-                "lying hip cross over"
-              ]
-            },
-            {
-              "title": "warm up 5min",
-              "lines": [
-                "on every 2:30 x 2 rounds",
-                "8 good mornings",
-                "8 reverse lunges",
-                "20sec side plank (each side)",
-                "*remaining time row"
-              ]
-            },
-            {
-              "title": "deadlift 14min",
-              "lines": [
-                "3 sets",
-                "12-10-8 reps @rpe 8-9",
-                "hypertrophy"
-              ]
-            },
-            {
-              "title": "conditioning 16min",
-              "lines": [
-                "for time",
-                "5 rounds",
-                "18/14cal row",
-                "12 kb goblet reverse lunges 32/24kg",
-                "1 lap suitcase carry",
-                "aerobic capacity",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-11-20/"
         }
       ]
     },
@@ -600,6 +599,20 @@
       "name": "CrossFit.com",
       "url": "https://www.crossfit.com/",
       "wods": [
+        {
+          "date": "2026-12-04",
+          "sections": [
+            {
+              "title": "5 rounds for calories of:",
+              "lines": [
+                "2-minute air bike",
+                "2-minute rest",
+                "Post total calories to comments."
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261204"
+        },
         {
           "date": "2026-12-03",
           "sections": [
@@ -653,30 +666,18 @@
           "date": "2026-11-30",
           "sections": [
             {
-              "title": "Workout",
+              "title": "18-14-10-6 reps for time of:",
               "lines": [
-                "Monday",
-                "261130",
-                "Learn the Movement â"
+                "Single-leg squats",
+                "Dumbbell push presses",
+                "Perform 4 wall walks after each set.",
+                "â 35-lb dumbbells",
+                "â 50-lb dumbbells",
+                "Post time to comments."
               ]
             }
           ],
           "url": "https://www.crossfit.com/261130"
-        },
-        {
-          "date": "2026-11-29",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "Rest Day",
-                "Choose Rest Before Rest Chooses You: A CrossFit Guide to Recovery",
-                "Training drives your fitness, but recovery is what lets that training pay off. Learn the difference between rest and recovery, how sleep, nutrition, and stress affect your progress, and the simple markers that tell you when to back off. Skip the ice baths and expensive gadgets and master the fundamentals that matter most.",
-                "View the CrossFit map"
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261129"
         },
         {
           "date": "2026-11-28",
@@ -684,13 +685,9 @@
             {
               "title": "Workout",
               "lines": [
-                "On a 12-minute clock, complete 4 rounds of:",
-                "12/15-calorie row",
-                "50-foot dumbbell front rack walking lunges",
-                "Max calories on the rower with remaining time",
-                "â 35-lb dumbbells",
-                "â 50-lb dumbbells",
-                "Post total calories to comments."
+                "Saturday",
+                "261128",
+                "Learn the Movement â"
               ]
             }
           ],
@@ -700,53 +697,25 @@
           "date": "2026-11-27",
           "sections": [
             {
-              "title": "For time:",
+              "title": "Workout",
               "lines": [
-                "100 double-unders",
-                "7 barbell complexes",
-                "25 toes-to-bars",
-                "7 barbell complexes",
-                "25 toes-to-bars",
-                "7 barbell complexes",
-                "100 double-unders",
-                "The barbell complex is 1 power clean + 1 front squat + 1 push press + 1 thruster.",
-                "All complex sets must be unbroken.",
-                "â 75-lb barbell",
-                "â 115-lb barbell",
-                "Post time to comments."
+                "Friday",
+                "261127",
+                "Learn the Movement â"
               ]
             }
           ],
           "url": "https://www.crossfit.com/261127"
         },
         {
-          "date": "2026-11-26",
+          "date": "2026-11-25",
           "sections": [
             {
               "title": "Workout",
               "lines": [
-                "Rest Day",
-                "Strength and Conditioning: Why You Donât Have to Choose",
-                "Old-school wisdom says you must choose between strength and endurance. Learn why concurrent training works, how much running is too much, why nutrition may matter more than extra training, and how bodyweight work builds muscle.",
-                "View the CrossFit map"
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261126"
-        },
-        {
-          "date": "2026-11-25",
-          "sections": [
-            {
-              "title": "For time:",
-              "lines": [
-                "15 bar muscle-ups",
-                "45 burpees",
-                "12 bar muscle-ups",
-                "36 burpees",
-                "9 bar muscle-ups",
-                "27 burpees",
-                "Post time to comments."
+                "Wednesday",
+                "261125",
+                "See Course Photos â"
               ]
             }
           ],
@@ -793,20 +762,6 @@
             }
           ],
           "url": "https://www.crossfit.com/261121"
-        },
-        {
-          "date": "2026-11-20",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "Friday",
-                "261120",
-                "Learn the Movement â"
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261120"
         }
       ]
     }
