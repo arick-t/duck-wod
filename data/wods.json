@@ -1,11 +1,49 @@
 {
-  "last_updated": "2026-12-04T04:53:25.804445",
+  "last_updated": "2026-12-05T12:45:07.109519",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-12-05",
+          "sections": [
+            {
+              "title": "mobility 3min",
+              "lines": [
+                "1:00 each",
+                "lat stretch",
+                "instep rotations",
+                "scorpions"
+              ]
+            },
+            {
+              "title": "warm up 5min",
+              "lines": [
+                "amrap 5min",
+                "10 prone snow angels",
+                "10 burpees",
+                "*partner is biking"
+              ]
+            },
+            {
+              "title": "conditioning 34min",
+              "lines": [
+                "in teams of 2",
+                "amrap 8-10-12min",
+                "10 synchro burpees",
+                "14 push presses 40/30kg",
+                "18 partner sit ups",
+                "22/20/18cal bike",
+                "2min rest between amraps",
+                "*pick up where you left off",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-12-05/"
+        },
         {
           "date": "2026-12-04",
           "sections": [
@@ -550,47 +588,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-11-22/"
-        },
-        {
-          "date": "2026-11-21",
-          "sections": [
-            {
-              "title": "mobility 3min",
-              "lines": [
-                "1:00 each",
-                "hand walk",
-                "90/90 hip rotations",
-                "lat stretch"
-              ]
-            },
-            {
-              "title": "warm up 5min",
-              "lines": [
-                "amrap 5min",
-                "8 burpees",
-                "8 prone snow angels",
-                "*partner is holding plank position"
-              ]
-            },
-            {
-              "title": "conditioning 30min",
-              "lines": [
-                "in teams of 2",
-                "amrap 30min",
-                "(I go, you go)",
-                "24 sit ups",
-                "16 alternating db hang snatches 22,5/15kg",
-                "8 burpees to target",
-                "Endurance for Open Gym",
-                "for time",
-                "10 sets",
-                "600/500m ski",
-                "– rest :30 between sets",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-11-21/"
         }
       ]
     },
@@ -599,6 +596,26 @@
       "name": "CrossFit.com",
       "url": "https://www.crossfit.com/",
       "wods": [
+        {
+          "date": "2026-12-05",
+          "sections": [
+            {
+              "title": "For time:",
+              "lines": [
+                "21 hang squat cleans, weight 1",
+                "21 pull-ups",
+                "15 hang squat cleans, weight 2",
+                "15 chest-to-bar pull-ups",
+                "9 hang squat cleans, weight 3",
+                "9 bar muscle-ups",
+                "â 65/95/115-lb barbell",
+                "â 95/135/165-lb barbell",
+                "Post time to comments."
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261205"
+        },
         {
           "date": "2026-12-04",
           "sections": [
@@ -680,14 +697,33 @@
           "url": "https://www.crossfit.com/261130"
         },
         {
+          "date": "2026-11-29",
+          "sections": [
+            {
+              "title": "Workout",
+              "lines": [
+                "Rest Day",
+                "Choose Rest Before Rest Chooses You: A CrossFit Guide to Recovery",
+                "Training drives your fitness, but recovery is what lets that training pay off. Learn the difference between rest and recovery, how sleep, nutrition, and stress affect your progress, and the simple markers that tell you when to back off. Skip the ice baths and expensive gadgets and master the fundamentals that matter most.",
+                "View the CrossFit map"
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261129"
+        },
+        {
           "date": "2026-11-28",
           "sections": [
             {
               "title": "Workout",
               "lines": [
-                "Saturday",
-                "261128",
-                "Learn the Movement â"
+                "On a 12-minute clock, complete 4 rounds of:",
+                "12/15-calorie row",
+                "50-foot dumbbell front rack walking lunges",
+                "Max calories on the rower with remaining time",
+                "â 35-lb dumbbells",
+                "â 50-lb dumbbells",
+                "Post total calories to comments."
               ]
             }
           ],
@@ -697,25 +733,53 @@
           "date": "2026-11-27",
           "sections": [
             {
-              "title": "Workout",
+              "title": "For time:",
               "lines": [
-                "Friday",
-                "261127",
-                "Learn the Movement â"
+                "100 double-unders",
+                "7 barbell complexes",
+                "25 toes-to-bars",
+                "7 barbell complexes",
+                "25 toes-to-bars",
+                "7 barbell complexes",
+                "100 double-unders",
+                "The barbell complex is 1 power clean + 1 front squat + 1 push press + 1 thruster.",
+                "All complex sets must be unbroken.",
+                "â 75-lb barbell",
+                "â 115-lb barbell",
+                "Post time to comments."
               ]
             }
           ],
           "url": "https://www.crossfit.com/261127"
         },
         {
-          "date": "2026-11-25",
+          "date": "2026-11-26",
           "sections": [
             {
               "title": "Workout",
               "lines": [
-                "Wednesday",
-                "261125",
-                "See Course Photos â"
+                "Rest Day",
+                "Strength and Conditioning: Why You Donât Have to Choose",
+                "Old-school wisdom says you must choose between strength and endurance. Learn why concurrent training works, how much running is too much, why nutrition may matter more than extra training, and how bodyweight work builds muscle.",
+                "View the CrossFit map"
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261126"
+        },
+        {
+          "date": "2026-11-25",
+          "sections": [
+            {
+              "title": "For time:",
+              "lines": [
+                "15 bar muscle-ups",
+                "45 burpees",
+                "12 bar muscle-ups",
+                "36 burpees",
+                "9 bar muscle-ups",
+                "27 burpees",
+                "Post time to comments."
               ]
             }
           ],
@@ -727,9 +791,17 @@
             {
               "title": "Workout",
               "lines": [
-                "Tuesday",
-                "261124",
-                "CrossFit Hero and Tribute Workouts â"
+                "Owen"
+              ]
+            },
+            {
+              "title": "5 rounds for time of:",
+              "lines": [
+                "24 back squats",
+                "800-meter run",
+                "â Bodyweight",
+                "â Bodyweight",
+                "Post time to comments."
               ]
             }
           ],
@@ -741,27 +813,32 @@
             {
               "title": "Workout",
               "lines": [
-                "Monday",
-                "261123",
-                "Learn the Movement â"
+                "Power snatch 3-3-3-3-3-3-3 reps",
+                "Compare to",
+                "240312",
+                "and similar",
+                "260930",
+                ".",
+                "Post loads to comments."
               ]
             }
           ],
           "url": "https://www.crossfit.com/261123"
         },
         {
-          "date": "2026-11-21",
+          "date": "2026-11-22",
           "sections": [
             {
               "title": "Workout",
               "lines": [
-                "Saturday",
-                "261121",
-                "Learn the Movement â"
+                "Rest Day",
+                "Lean For Life, Part 2: Your Brain Has an Elephant Problem",
+                "Your rational brain wants to lose 20 pounds, but your instincts want the cinnamon bun, and willpower alone rarely wins that fight. Learn how food companies hijack your appetite and how protein, whole foods, sleep, meal timing, and the right environment can make healthy eating the path of least resistance.",
+                "View the CrossFit map"
               ]
             }
           ],
-          "url": "https://www.crossfit.com/261121"
+          "url": "https://www.crossfit.com/261122"
         }
       ]
     }
