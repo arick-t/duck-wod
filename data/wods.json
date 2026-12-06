@@ -1,11 +1,52 @@
 {
-  "last_updated": "2026-12-05T12:45:07.109519",
+  "last_updated": "2026-12-06T12:43:31.049413",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-12-06",
+          "sections": [
+            {
+              "title": "mobility 3min",
+              "lines": [
+                "1:00 each",
+                "hand walk",
+                "crab stretch",
+                "instep rotation"
+              ]
+            },
+            {
+              "title": "warm up 6min",
+              "lines": [
+                "30sec on / 15sec off x2 rounds",
+                "1. air squats",
+                "2. row",
+                "3. scap. push ups",
+                "4. kb deadlifts"
+              ]
+            },
+            {
+              "title": "conditioning 35min",
+              "lines": [
+                "emom 35min (7 rounds)",
+                "1. 30-50sec (weighted) wall sit",
+                "2. 10-15cal row",
+                "3. 5-8 strict ring dips",
+                "4. 14-18 kb swings",
+                "5. rest",
+                "Sunday Endurance for Open Gym",
+                "8 sets row",
+                "400m rpe 7,5-8,5",
+                "100m recovery pace",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-12-06/"
+        },
         {
           "date": "2026-12-05",
           "sections": [
@@ -551,43 +592,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-11-23/"
-        },
-        {
-          "date": "2026-11-22",
-          "sections": [
-            {
-              "title": "mobility 3min",
-              "lines": [
-                "1:00 each",
-                "instep rotation",
-                "lat stretch",
-                "hand walk"
-              ]
-            },
-            {
-              "title": "warm up 6min",
-              "lines": [
-                "30sec on / 15sec off x2 rounds",
-                "1. prone snow angels",
-                "2. bike/ski",
-                "3. ring rows",
-                "4. box step ups"
-              ]
-            },
-            {
-              "title": "conditioning 35min",
-              "lines": [
-                "emom 35min (7 rounds)",
-                "1. 30-50sec hand stand hold",
-                "2. 10-15cal bike/ski",
-                "3. 6-8 strict chin ups",
-                "4. 12-16 db box step ups (50cm)",
-                "5. rest",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-11-22/"
         }
       ]
     },
@@ -596,6 +600,19 @@
       "name": "CrossFit.com",
       "url": "https://www.crossfit.com/",
       "wods": [
+        {
+          "date": "2026-12-06",
+          "sections": [
+            {
+              "title": "Workout",
+              "lines": [
+                "Rest Day",
+                "Complete a Hero or Girl WOD and Track Your Progress"
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261206"
+        },
         {
           "date": "2026-12-05",
           "sections": [
@@ -620,30 +637,15 @@
           "date": "2026-12-04",
           "sections": [
             {
-              "title": "5 rounds for calories of:",
+              "title": "Workout",
               "lines": [
-                "2-minute air bike",
-                "2-minute rest",
-                "Post total calories to comments."
+                "Friday",
+                "261204",
+                "Check Out Echo Bikes â"
               ]
             }
           ],
           "url": "https://www.crossfit.com/261204"
-        },
-        {
-          "date": "2026-12-03",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "Rest Day",
-                "Protein Maxxing: What the Research Actually Says",
-                "Protein coffee. Protein water. Even protein vodka. Meanwhile, longevity headlines warn that too much protein could shorten your life. So which is it? Learn what protein does in the body beyond building muscle, how much active adults really need, what the animal and observational studies can and can't tell us, and why the food your protein comes in matters as much as the grams on the label.",
-                "View the CrossFit map"
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261203"
         },
         {
           "date": "2026-12-02",
@@ -651,11 +653,9 @@
             {
               "title": "Workout",
               "lines": [
-                "Back squat 5-5-5-5-5 reps",
-                "Compare to",
-                "260619",
-                ".",
-                "Post loads to comments."
+                "Wednesday",
+                "261202",
+                "Learn the Movement â"
               ]
             }
           ],
@@ -665,15 +665,11 @@
           "date": "2026-12-01",
           "sections": [
             {
-              "title": "For time:",
+              "title": "Workout",
               "lines": [
-                "1,600-meter run",
-                "10 rope climbs to 15 feet",
-                "Log three scores: run time, rope climb time, and total time.",
-                "Compare mile run time to",
-                "260727",
-                ".",
-                "Post scores and total time to comments."
+                "Tuesday",
+                "261201",
+                "See Course Photos â"
               ]
             }
           ],
@@ -683,33 +679,15 @@
           "date": "2026-11-30",
           "sections": [
             {
-              "title": "18-14-10-6 reps for time of:",
+              "title": "Workout",
               "lines": [
-                "Single-leg squats",
-                "Dumbbell push presses",
-                "Perform 4 wall walks after each set.",
-                "â 35-lb dumbbells",
-                "â 50-lb dumbbells",
-                "Post time to comments."
+                "Monday",
+                "261130",
+                "Learn the Movement â"
               ]
             }
           ],
           "url": "https://www.crossfit.com/261130"
-        },
-        {
-          "date": "2026-11-29",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "Rest Day",
-                "Choose Rest Before Rest Chooses You: A CrossFit Guide to Recovery",
-                "Training drives your fitness, but recovery is what lets that training pay off. Learn the difference between rest and recovery, how sleep, nutrition, and stress affect your progress, and the simple markers that tell you when to back off. Skip the ice baths and expensive gadgets and master the fundamentals that matter most.",
-                "View the CrossFit map"
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261129"
         },
         {
           "date": "2026-11-28",
@@ -717,13 +695,9 @@
             {
               "title": "Workout",
               "lines": [
-                "On a 12-minute clock, complete 4 rounds of:",
-                "12/15-calorie row",
-                "50-foot dumbbell front rack walking lunges",
-                "Max calories on the rower with remaining time",
-                "â 35-lb dumbbells",
-                "â 50-lb dumbbells",
-                "Post total calories to comments."
+                "Saturday",
+                "261128",
+                "Learn the Movement â"
               ]
             }
           ],
@@ -771,15 +745,11 @@
           "date": "2026-11-25",
           "sections": [
             {
-              "title": "For time:",
+              "title": "Workout",
               "lines": [
-                "15 bar muscle-ups",
-                "45 burpees",
-                "12 bar muscle-ups",
-                "36 burpees",
-                "9 bar muscle-ups",
-                "27 burpees",
-                "Post time to comments."
+                "Wednesday",
+                "261125",
+                "See Course Photos â"
               ]
             }
           ],
@@ -824,21 +794,6 @@
             }
           ],
           "url": "https://www.crossfit.com/261123"
-        },
-        {
-          "date": "2026-11-22",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "Rest Day",
-                "Lean For Life, Part 2: Your Brain Has an Elephant Problem",
-                "Your rational brain wants to lose 20 pounds, but your instincts want the cinnamon bun, and willpower alone rarely wins that fight. Learn how food companies hijack your appetite and how protein, whole foods, sleep, meal timing, and the right environment can make healthy eating the path of least resistance.",
-                "View the CrossFit map"
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261122"
         }
       ]
     }
