@@ -1,11 +1,56 @@
 {
-  "last_updated": "2026-12-09T17:28:27.423061",
+  "last_updated": "2026-12-10T19:01:08.257425",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-12-10",
+          "sections": [
+            {
+              "title": "warm up 4 min",
+              "lines": [
+                "line drills"
+              ]
+            },
+            {
+              "title": "pull up prep 6min",
+              "lines": [
+                "1. hollow hold",
+                "2. arch hold",
+                "3. scap. pull up"
+              ]
+            },
+            {
+              "title": "chin up 12min",
+              "lines": [
+                "3 sets",
+                "7-5-3",
+                "chin ups",
+                "(build in weight)"
+              ]
+            },
+            {
+              "title": "conditioning 13min",
+              "lines": [
+                "for time",
+                "50 sit ups",
+                "30 pull ups",
+                "40 sit ups",
+                "20 pull ups",
+                "30 sit ups",
+                "10 pull ups",
+                "20 sit ups",
+                "5 pull ups",
+                "rx+: chest to bar pull ups",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-12-10/"
+        },
         {
           "date": "2026-12-09",
           "sections": [
@@ -557,38 +602,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-11-27/"
-        },
-        {
-          "date": "2026-11-26",
-          "sections": [
-            {
-              "title": "warm up 5min",
-              "lines": [
-                "line drills"
-              ]
-            },
-            {
-              "title": "back rack lunges 12min",
-              "lines": [
-                "find a heavy set of 10",
-                "back rack lunges"
-              ]
-            },
-            {
-              "title": "conditioning 14min",
-              "lines": [
-                "amrap 6-4-2min",
-                "8 db devil cleans 2x22,5/15kg",
-                "8 lanes shuttle runs",
-                "16 v-ups",
-                "1min rest between amraps",
-                "*pick up where you left off",
-                "aerobic power & muscular endurance",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-11-26/"
         }
       ]
     },
@@ -597,6 +610,21 @@
       "name": "CrossFit.com",
       "url": "https://www.crossfit.com/",
       "wods": [
+        {
+          "date": "2026-12-10",
+          "sections": [
+            {
+              "title": "Workout",
+              "lines": [
+                "Rest Day",
+                "Your Resolution Isn't the Problem: How To Make It Stick",
+                "Every January, the naysayers say resolutions donât work. The research says otherwise. Learn what the studies really show about New Yearâs resolutions, why the first month is the hardest, why a new habit takes closer to 66 days than 21, and five simple ways to make your fitness resolution stick through the toughest stretch.",
+                "View the CrossFit map"
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261210"
+        },
         {
           "date": "2026-12-09",
           "sections": [
@@ -681,17 +709,11 @@
           "date": "2026-12-05",
           "sections": [
             {
-              "title": "For time:",
+              "title": "Workout",
               "lines": [
-                "21 hang squat cleans, weight 1",
-                "21 pull-ups",
-                "15 hang squat cleans, weight 2",
-                "15 chest-to-bar pull-ups",
-                "9 hang squat cleans, weight 3",
-                "9 bar muscle-ups",
-                "â 65/95/115-lb barbell",
-                "â 95/135/165-lb barbell",
-                "Post time to comments."
+                "Saturday",
+                "261205",
+                "Learn the Movement â"
               ]
             }
           ],
@@ -701,11 +723,11 @@
           "date": "2026-12-04",
           "sections": [
             {
-              "title": "5 rounds for calories of:",
+              "title": "Workout",
               "lines": [
-                "2-minute air bike",
-                "2-minute rest",
-                "Post total calories to comments."
+                "Friday",
+                "261204",
+                "Check Out Echo Bikes â"
               ]
             }
           ],
@@ -732,11 +754,9 @@
             {
               "title": "Workout",
               "lines": [
-                "Back squat 5-5-5-5-5 reps",
-                "Compare to",
-                "260619",
-                ".",
-                "Post loads to comments."
+                "Wednesday",
+                "261202",
+                "Learn the Movement â"
               ]
             }
           ],
@@ -746,15 +766,11 @@
           "date": "2026-12-01",
           "sections": [
             {
-              "title": "For time:",
+              "title": "Workout",
               "lines": [
-                "1,600-meter run",
-                "10 rope climbs to 15 feet",
-                "Log three scores: run time, rope climb time, and total time.",
-                "Compare mile run time to",
-                "260727",
-                ".",
-                "Post scores and total time to comments."
+                "Tuesday",
+                "261201",
+                "See Course Photos â"
               ]
             }
           ],
@@ -764,14 +780,11 @@
           "date": "2026-11-30",
           "sections": [
             {
-              "title": "18-14-10-6 reps for time of:",
+              "title": "Workout",
               "lines": [
-                "Single-leg squats",
-                "Dumbbell push presses",
-                "Perform 4 wall walks after each set.",
-                "â 35-lb dumbbells",
-                "â 50-lb dumbbells",
-                "Post time to comments."
+                "Monday",
+                "261130",
+                "Learn the Movement â"
               ]
             }
           ],
@@ -804,21 +817,6 @@
             }
           ],
           "url": "https://www.crossfit.com/261127"
-        },
-        {
-          "date": "2026-11-26",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "Rest Day",
-                "Strength and Conditioning: Why You Donât Have to Choose",
-                "Old-school wisdom says you must choose between strength and endurance. Learn why concurrent training works, how much running is too much, why nutrition may matter more than extra training, and how bodyweight work builds muscle.",
-                "View the CrossFit map"
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261126"
         }
       ]
     }
