@@ -1,11 +1,54 @@
 {
-  "last_updated": "2026-12-10T19:01:08.257425",
+  "last_updated": "2026-12-11T20:16:01.755625",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-12-11",
+          "sections": [
+            {
+              "title": "mobility 3min",
+              "lines": [
+                "1:00 each",
+                "hand walk",
+                "instep rotation",
+                "lat stretch on box"
+              ]
+            },
+            {
+              "title": "warm up 5min",
+              "lines": [
+                "on every 2:30 x 2 rounds",
+                "10 prone snow angels",
+                "10 good mornings",
+                "10 box step ups",
+                "*remaining time bike/ski"
+              ]
+            },
+            {
+              "title": "deadlift 14min",
+              "lines": [
+                "find a heavy set of",
+                "8 deadlifts"
+              ]
+            },
+            {
+              "title": "conditioning 20min",
+              "lines": [
+                "amrap 20min",
+                "8 devil presses",
+                "16 db box step ups 60/50cm",
+                "24/20cal bike/ski",
+                "dumbbell: 1x 22,5/15kg",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-12-11/"
+        },
         {
           "date": "2026-12-10",
           "sections": [
@@ -561,47 +604,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-11-28/"
-        },
-        {
-          "date": "2026-11-27",
-          "sections": [
-            {
-              "title": "warm up 4min",
-              "lines": [
-                "emom 4min",
-                "1. bike/ski",
-                "2. calf stretch/scorpions"
-              ]
-            },
-            {
-              "title": "skill/prep 8min",
-              "lines": [
-                "push jerk / double under"
-              ]
-            },
-            {
-              "title": "push jerk 10min",
-              "lines": [
-                "find a heavy complex of",
-                "2 push press",
-                "1 push jerk",
-                "explosive power"
-              ]
-            },
-            {
-              "title": "conditioning 15min",
-              "lines": [
-                "amrap 2:30 x 6 rounds",
-                "50 double unders",
-                "8 push jerks 60/40kg",
-                "max cal bike/ski",
-                "score: total cals",
-                "explosive capacity & aerobic power",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-11-27/"
         }
       ]
     },
@@ -610,6 +612,26 @@
       "name": "CrossFit.com",
       "url": "https://www.crossfit.com/",
       "wods": [
+        {
+          "date": "2026-12-11",
+          "sections": [
+            {
+              "title": "Workout",
+              "lines": [
+                "Test 4"
+              ]
+            },
+            {
+              "title": "1 set for load and reps of:",
+              "lines": [
+                "1-rep-max deadlift",
+                "Max set of deficit handstand push-ups",
+                "Post score to comments."
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261211"
+        },
         {
           "date": "2026-12-10",
           "sections": [
@@ -654,15 +676,9 @@
             {
               "title": "Workout",
               "lines": [
-                "Test 2"
-              ]
-            },
-            {
-              "title": "15 reps for load of:",
-              "lines": [
-                "Clean and jerks",
-                "Perform the set unbroken.",
-                "Post load to comments."
+                "Tuesday",
+                "261208",
+                "See Course Photos â"
               ]
             }
           ],
@@ -709,11 +725,17 @@
           "date": "2026-12-05",
           "sections": [
             {
-              "title": "Workout",
+              "title": "For time:",
               "lines": [
-                "Saturday",
-                "261205",
-                "Learn the Movement â"
+                "21 hang squat cleans, weight 1",
+                "21 pull-ups",
+                "15 hang squat cleans, weight 2",
+                "15 chest-to-bar pull-ups",
+                "9 hang squat cleans, weight 3",
+                "9 bar muscle-ups",
+                "â 65/95/115-lb barbell",
+                "â 95/135/165-lb barbell",
+                "Post time to comments."
               ]
             }
           ],
@@ -723,11 +745,11 @@
           "date": "2026-12-04",
           "sections": [
             {
-              "title": "Workout",
+              "title": "5 rounds for calories of:",
               "lines": [
-                "Friday",
-                "261204",
-                "Check Out Echo Bikes â"
+                "2-minute air bike",
+                "2-minute rest",
+                "Post total calories to comments."
               ]
             }
           ],
@@ -766,11 +788,15 @@
           "date": "2026-12-01",
           "sections": [
             {
-              "title": "Workout",
+              "title": "For time:",
               "lines": [
-                "Tuesday",
-                "261201",
-                "See Course Photos â"
+                "1,600-meter run",
+                "10 rope climbs to 15 feet",
+                "Log three scores: run time, rope climb time, and total time.",
+                "Compare mile run time to",
+                "260727",
+                ".",
+                "Post scores and total time to comments."
               ]
             }
           ],
@@ -780,15 +806,33 @@
           "date": "2026-11-30",
           "sections": [
             {
-              "title": "Workout",
+              "title": "18-14-10-6 reps for time of:",
               "lines": [
-                "Monday",
-                "261130",
-                "Learn the Movement â"
+                "Single-leg squats",
+                "Dumbbell push presses",
+                "Perform 4 wall walks after each set.",
+                "â 35-lb dumbbells",
+                "â 50-lb dumbbells",
+                "Post time to comments."
               ]
             }
           ],
           "url": "https://www.crossfit.com/261130"
+        },
+        {
+          "date": "2026-11-29",
+          "sections": [
+            {
+              "title": "Workout",
+              "lines": [
+                "Rest Day",
+                "Choose Rest Before Rest Chooses You: A CrossFit Guide to Recovery",
+                "Training drives your fitness, but recovery is what lets that training pay off. Learn the difference between rest and recovery, how sleep, nutrition, and stress affect your progress, and the simple markers that tell you when to back off. Skip the ice baths and expensive gadgets and master the fundamentals that matter most.",
+                "View the CrossFit map"
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261129"
         },
         {
           "date": "2026-11-28",
@@ -796,27 +840,17 @@
             {
               "title": "Workout",
               "lines": [
-                "Saturday",
-                "261128",
-                "Learn the Movement â"
+                "On a 12-minute clock, complete 4 rounds of:",
+                "12/15-calorie row",
+                "50-foot dumbbell front rack walking lunges",
+                "Max calories on the rower with remaining time",
+                "â 35-lb dumbbells",
+                "â 50-lb dumbbells",
+                "Post total calories to comments."
               ]
             }
           ],
           "url": "https://www.crossfit.com/261128"
-        },
-        {
-          "date": "2026-11-27",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "Friday",
-                "261127",
-                "Learn the Movement â"
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261127"
         }
       ]
     }
