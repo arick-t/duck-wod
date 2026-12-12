@@ -1,11 +1,48 @@
 {
-  "last_updated": "2026-12-11T20:16:01.755625",
+  "last_updated": "2026-12-12T19:04:15.801704",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-12-12",
+          "sections": [
+            {
+              "title": "mobility 3min",
+              "lines": [
+                "1:00 each",
+                "lat stretch",
+                "instep rotations",
+                "sumo squat stretch"
+              ]
+            },
+            {
+              "title": "warm up 6min",
+              "lines": [
+                "amrap 6min",
+                "10 scap. push ups",
+                "10 medball squats",
+                "10 ring rows",
+                "*partner is rowing"
+              ]
+            },
+            {
+              "title": "conditioning 32min",
+              "lines": [
+                "in teams of 2",
+                "for time",
+                "6 rounds",
+                "44 wall balls 20/14lbs",
+                "24/22/20cal row",
+                "14 strict pull ups",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-12-12/"
+        },
         {
           "date": "2026-12-11",
           "sections": [
@@ -565,45 +602,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-11-29/"
-        },
-        {
-          "date": "2026-11-28",
-          "sections": [
-            {
-              "title": "mobility 3min",
-              "lines": [
-                "1:00 each",
-                "hand walk",
-                "90/90 hip rotations",
-                "scorpions"
-              ]
-            },
-            {
-              "title": "warm up 6min",
-              "lines": [
-                "amrap 6min",
-                "8 dball deadlifts",
-                "8 box step ups",
-                "8 burpees",
-                "*partner is rowing"
-              ]
-            },
-            {
-              "title": "conditioning 34min",
-              "lines": [
-                "in teams of 2",
-                "for time",
-                "3 rounds",
-                "40 dball over shoulder 20/15kg",
-                "60 dball box step ups (50cm)",
-                "800/750/700m row",
-                "on every 5:00 (starting at 0:00) 16 burpees over the rower",
-                "aerobic capacity",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-11-28/"
         }
       ]
     },
@@ -613,20 +611,37 @@
       "url": "https://www.crossfit.com/",
       "wods": [
         {
+          "date": "2026-12-12",
+          "sections": [
+            {
+              "title": "Workout",
+              "lines": [
+                "Test 5"
+              ]
+            },
+            {
+              "title": "For time:",
+              "lines": [
+                "800-meter run",
+                "21 thrusters",
+                "21 L pull-ups",
+                "â 55-lb barbell",
+                "â 75-lb barbell",
+                "Post time to comments."
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261212"
+        },
+        {
           "date": "2026-12-11",
           "sections": [
             {
               "title": "Workout",
               "lines": [
-                "Test 4"
-              ]
-            },
-            {
-              "title": "1 set for load and reps of:",
-              "lines": [
-                "1-rep-max deadlift",
-                "Max set of deficit handstand push-ups",
-                "Post score to comments."
+                "Friday",
+                "261211",
+                "Learn the Movement â"
               ]
             }
           ],
@@ -676,9 +691,15 @@
             {
               "title": "Workout",
               "lines": [
-                "Tuesday",
-                "261208",
-                "See Course Photos â"
+                "Test 2"
+              ]
+            },
+            {
+              "title": "15 reps for load of:",
+              "lines": [
+                "Clean and jerks",
+                "Perform the set unbroken.",
+                "Post load to comments."
               ]
             }
           ],
@@ -776,9 +797,11 @@
             {
               "title": "Workout",
               "lines": [
-                "Wednesday",
-                "261202",
-                "Learn the Movement â"
+                "Back squat 5-5-5-5-5 reps",
+                "Compare to",
+                "260619",
+                ".",
+                "Post loads to comments."
               ]
             }
           ],
@@ -833,24 +856,6 @@
             }
           ],
           "url": "https://www.crossfit.com/261129"
-        },
-        {
-          "date": "2026-11-28",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "On a 12-minute clock, complete 4 rounds of:",
-                "12/15-calorie row",
-                "50-foot dumbbell front rack walking lunges",
-                "Max calories on the rower with remaining time",
-                "â 35-lb dumbbells",
-                "â 50-lb dumbbells",
-                "Post total calories to comments."
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261128"
         }
       ]
     }
