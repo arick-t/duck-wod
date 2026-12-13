@@ -1,11 +1,52 @@
 {
-  "last_updated": "2026-12-12T19:04:15.801704",
+  "last_updated": "2026-12-13T18:35:57.950225",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-12-13",
+          "sections": [
+            {
+              "title": "mobility 3min",
+              "lines": [
+                "1:00 each",
+                "hand walk",
+                "lat stretch",
+                "calf stretch"
+              ]
+            },
+            {
+              "title": "warm up 6min",
+              "lines": [
+                "30sec on / 15sec off x2 rounds",
+                "1. db deadlifts",
+                "2. row",
+                "3. hollow hold",
+                "4. squat jumps"
+              ]
+            },
+            {
+              "title": "conditioning 35min",
+              "lines": [
+                "emom 35min (7 rounds)",
+                "1. 14-18 db hang snatches",
+                "2. 10-15cal row",
+                "3. 6-8 strict toes to bar",
+                "4. 15-20 box jumps",
+                "5. rest",
+                "Sunday Endurance for Open Gym",
+                "5 rounds",
+                "30/24cal bike",
+                "rest 2:00 between rounds",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-12-13/"
+        },
         {
           "date": "2026-12-12",
           "sections": [
@@ -554,54 +595,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-11-30/"
-        },
-        {
-          "date": "2026-11-29",
-          "sections": [
-            {
-              "title": "mobility 3min",
-              "lines": [
-                "1:00 each",
-                "hand walk",
-                "lat stretch",
-                "instep rotation"
-              ]
-            },
-            {
-              "title": "warm up 6min",
-              "lines": [
-                "30sec on / 15sec off x2 rounds",
-                "1. prone snow angels",
-                "2. row",
-                "3. hollow hold",
-                "4. side lunges"
-              ]
-            },
-            {
-              "title": "conditioning 35min",
-              "lines": [
-                "emom 35min (7 rounds)",
-                "1. 4-6 wall walks",
-                "2. 10-15cal row",
-                "3. 6-8 strict toes to bar",
-                "4. 10-16 goblet cossack squats",
-                "5. rest",
-                "Sunday Endurance for Open Gym",
-                "bike, ski or row",
-                "6 rounds",
-                "for calories",
-                "30sec on / 30sec rest",
-                "2:00 rest",
-                "6 rounds",
-                "for calories",
-                "20sec on / 40sec rest",
-                "Damijan",
-                "140cal 🫣",
-                "29. November 2026, 10:27"
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-11-29/"
         }
       ]
     },
@@ -610,6 +603,21 @@
       "name": "CrossFit.com",
       "url": "https://www.crossfit.com/",
       "wods": [
+        {
+          "date": "2026-12-13",
+          "sections": [
+            {
+              "title": "Workout",
+              "lines": [
+                "Rest Day",
+                "How to Set a Fitness Goal You Can Measure and Achieve",
+                "Every January, thousands of people set the same goal: âget in better shape.â By March, most canât say whether theyâre making progress. Learn how to set a specific, challenging goal you can measure, pair it with habits and if-then plans that hold up on low-motivation days, and use benchmark workouts like Cindy to know for certain whether youâre getting fitter.",
+                "View the CrossFit map"
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261213"
+        },
         {
           "date": "2026-12-12",
           "sections": [
@@ -639,9 +647,15 @@
             {
               "title": "Workout",
               "lines": [
-                "Friday",
-                "261211",
-                "Learn the Movement â"
+                "Test 4"
+              ]
+            },
+            {
+              "title": "1 set for load and reps of:",
+              "lines": [
+                "1-rep-max deadlift",
+                "Max set of deficit handstand push-ups",
+                "Post score to comments."
               ]
             }
           ],
@@ -841,21 +855,6 @@
             }
           ],
           "url": "https://www.crossfit.com/261130"
-        },
-        {
-          "date": "2026-11-29",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "Rest Day",
-                "Choose Rest Before Rest Chooses You: A CrossFit Guide to Recovery",
-                "Training drives your fitness, but recovery is what lets that training pay off. Learn the difference between rest and recovery, how sleep, nutrition, and stress affect your progress, and the simple markers that tell you when to back off. Skip the ice baths and expensive gadgets and master the fundamentals that matter most.",
-                "View the CrossFit map"
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261129"
         }
       ]
     }
