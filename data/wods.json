@@ -1,11 +1,54 @@
 {
-  "last_updated": "2026-12-13T18:35:57.950225",
+  "last_updated": "2026-12-14T20:09:30.759135",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-12-14",
+          "sections": [
+            {
+              "title": "mobility 4min",
+              "lines": [
+                "1:00 each",
+                "samson stretch",
+                "sumo squat stretch",
+                "lat stretch",
+                "thoracic rotations"
+              ]
+            },
+            {
+              "title": "warm up 4min",
+              "lines": [
+                "amrap 4min",
+                "10 elbow rotations",
+                "10 good mornings",
+                "20sec deep squat hold"
+              ]
+            },
+            {
+              "title": "skill/prep 8min",
+              "lines": [
+                "power clean"
+              ]
+            },
+            {
+              "title": "conditioning 22min",
+              "lines": [
+                "for time",
+                "60 power cleans 60/40kg",
+                "120/100cal row",
+                "180 air squats",
+                "* partition however you’d like",
+                "aerobic capacity & muscular endurance",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-12-14/"
+        },
         {
           "date": "2026-12-13",
           "sections": [
@@ -552,49 +595,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-12-01/"
-        },
-        {
-          "date": "2026-11-30",
-          "sections": [
-            {
-              "title": "mobility 4min",
-              "lines": [
-                "1:00 each",
-                "sumo squat stretch",
-                "lat stretch",
-                "scorpions",
-                "instep rotation"
-              ]
-            },
-            {
-              "title": "warm up 6min",
-              "lines": [
-                "40sec on / 20sec off x 6",
-                "1. shoulder taps (push up position)",
-                "2. ring rows",
-                "3. air squats"
-              ]
-            },
-            {
-              "title": "skill 10min",
-              "lines": [
-                "rope climb"
-              ]
-            },
-            {
-              "title": "conditioning 17min",
-              "lines": [
-                "for time",
-                "10 rounds",
-                "2/1 rope climbs",
-                "4 handstand push ups",
-                "6 double db front squats 2x22,5/15kg",
-                "muscular endurance",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-11-30/"
         }
       ]
     },
@@ -603,6 +603,23 @@
       "name": "CrossFit.com",
       "url": "https://www.crossfit.com/",
       "wods": [
+        {
+          "date": "2026-12-14",
+          "sections": [
+            {
+              "title": "3 rounds for time of:",
+              "lines": [
+                "500-meter row",
+                "50 air squats",
+                "25 push presses",
+                "â 65-lb barbell",
+                "â 95-lb barbell",
+                "Post time to comments."
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261214"
+        },
         {
           "date": "2026-12-13",
           "sections": [
@@ -760,17 +777,11 @@
           "date": "2026-12-05",
           "sections": [
             {
-              "title": "For time:",
+              "title": "Workout",
               "lines": [
-                "21 hang squat cleans, weight 1",
-                "21 pull-ups",
-                "15 hang squat cleans, weight 2",
-                "15 chest-to-bar pull-ups",
-                "9 hang squat cleans, weight 3",
-                "9 bar muscle-ups",
-                "â 65/95/115-lb barbell",
-                "â 95/135/165-lb barbell",
-                "Post time to comments."
+                "Saturday",
+                "261205",
+                "Learn the Movement â"
               ]
             }
           ],
@@ -811,11 +822,9 @@
             {
               "title": "Workout",
               "lines": [
-                "Back squat 5-5-5-5-5 reps",
-                "Compare to",
-                "260619",
-                ".",
-                "Post loads to comments."
+                "Wednesday",
+                "261202",
+                "Learn the Movement â"
               ]
             }
           ],
@@ -838,23 +847,6 @@
             }
           ],
           "url": "https://www.crossfit.com/261201"
-        },
-        {
-          "date": "2026-11-30",
-          "sections": [
-            {
-              "title": "18-14-10-6 reps for time of:",
-              "lines": [
-                "Single-leg squats",
-                "Dumbbell push presses",
-                "Perform 4 wall walks after each set.",
-                "â 35-lb dumbbells",
-                "â 50-lb dumbbells",
-                "Post time to comments."
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261130"
         }
       ]
     }
