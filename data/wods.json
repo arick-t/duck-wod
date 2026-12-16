@@ -1,11 +1,53 @@
 {
-  "last_updated": "2026-12-15T23:55:42.526445",
+  "last_updated": "2026-12-16T14:58:21.209941",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-12-16",
+          "sections": [
+            {
+              "title": "warm up 4min",
+              "lines": [
+                "emom 4min",
+                "1. row",
+                "2. hand walk/ samson stretch"
+              ]
+            },
+            {
+              "title": "skill/prep 8min",
+              "lines": [
+                "push jerk",
+                "& toes to bar"
+              ]
+            },
+            {
+              "title": "conditioning 16min",
+              "lines": [
+                "for time",
+                "1000/900m row",
+                "into",
+                "5 rounds",
+                "15 toes to bar",
+                "8 shoulder to overhead 60/40kg",
+                "aerobic power"
+              ]
+            },
+            {
+              "title": "leg stability 10min",
+              "lines": [
+                "40sec on / 20sec off x 10 rounds",
+                "1. wall sit march",
+                "2. deep lunge hold (20/20)",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-12-16/"
+        },
         {
           "date": "2026-12-15",
           "sections": [
@@ -558,43 +600,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-12-03/"
-        },
-        {
-          "date": "2026-12-02",
-          "sections": [
-            {
-              "title": "mobility 3min",
-              "lines": [
-                "1:00 each",
-                "hand walk",
-                "instep rotation",
-                "scorpions"
-              ]
-            },
-            {
-              "title": "warm up 6min",
-              "lines": [
-                "on every 1:00 x 6 rounds",
-                "1. 10 reverse lunges (remaining time ski)",
-                "2. 10 straight leg sit ups (remaining time row)",
-                "3. 10 push ups (remaining time bike)"
-              ]
-            },
-            {
-              "title": "conditioning 30min",
-              "lines": [
-                "for max reps",
-                "on every 10:00 x 3 rounds",
-                "1. 70/56cal ski into max front rack lunges 50/35kg",
-                "2. 70/56cal row into max toes to bar",
-                "3. 70/56cal bike into max db bench presses 2x22,5/15kg",
-                "score: total reps",
-                "aerobic capacity & muscular endurance",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-12-02/"
         }
       ]
     },
@@ -603,6 +608,19 @@
       "name": "CrossFit.com",
       "url": "https://www.crossfit.com/",
       "wods": [
+        {
+          "date": "2026-12-16",
+          "sections": [
+            {
+              "title": "For time:",
+              "lines": [
+                "350/500-calorie Echo bike",
+                "Post time to comments."
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261216"
+        },
         {
           "date": "2026-12-15",
           "sections": [
@@ -658,18 +676,9 @@
             {
               "title": "Workout",
               "lines": [
-                "Test 5"
-              ]
-            },
-            {
-              "title": "For time:",
-              "lines": [
-                "800-meter run",
-                "21 thrusters",
-                "21 L pull-ups",
-                "â 55-lb barbell",
-                "â 75-lb barbell",
-                "Post time to comments."
+                "Saturday",
+                "261212",
+                "Learn the Movement â"
               ]
             }
           ],
@@ -783,8 +792,9 @@
             {
               "title": "Workout",
               "lines": [
-                "Rest Day",
-                "Complete a Hero or Girl WOD and Track Your Progress"
+                "Sunday",
+                "261206",
+                "Hero and Tribute Workouts â"
               ]
             }
           ],
@@ -838,22 +848,6 @@
             }
           ],
           "url": "https://www.crossfit.com/261203"
-        },
-        {
-          "date": "2026-12-02",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "Back squat 5-5-5-5-5 reps",
-                "Compare to",
-                "260619",
-                ".",
-                "Post loads to comments."
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261202"
         }
       ]
     }
