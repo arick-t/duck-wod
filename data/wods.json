@@ -1,11 +1,55 @@
 {
-  "last_updated": "2026-12-16T14:58:21.209941",
+  "last_updated": "2026-12-17T10:40:43.301970",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-12-17",
+          "sections": [
+            {
+              "title": "mobility 3min",
+              "lines": [
+                "1:00 each",
+                "hand walk",
+                "instep rotation",
+                "lat stretch on box"
+              ]
+            },
+            {
+              "title": "warm up 5min",
+              "lines": [
+                "on every 2:30 x 2 rounds",
+                "10 prone snow angels",
+                "10 db deadlifts",
+                "10 box step ups",
+                "*remaining time bike/ski"
+              ]
+            },
+            {
+              "title": "sumo deadlift 15min",
+              "lines": [
+                "6 sets",
+                "3 sumo deadlifts",
+                "(build in weight)"
+              ]
+            },
+            {
+              "title": "conditioning 14min",
+              "lines": [
+                "on every 3:30 x 4 rounds",
+                "10 burpee box jumps 60/50cm",
+                "15/12cal bike/ski",
+                "20 db hang snatches 22,5/15kg",
+                "score: slowest round",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-12-17/"
+        },
         {
           "date": "2026-12-16",
           "sections": [
@@ -555,51 +599,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-12-04/"
-        },
-        {
-          "date": "2026-12-03",
-          "sections": [
-            {
-              "title": "mobility 3min",
-              "lines": [
-                "1:00 each",
-                "hand walk",
-                "lat stretch",
-                "lying hip cross over"
-              ]
-            },
-            {
-              "title": "warm up 4min",
-              "lines": [
-                "amrap 4min",
-                "10 db deadlifts",
-                "10 ring rows",
-                "30sec plank hold"
-              ]
-            },
-            {
-              "title": "bent over row 14min",
-              "lines": [
-                "3-4 sets",
-                "8 barbell bent over rows",
-                "hypertrophy"
-              ]
-            },
-            {
-              "title": "conditioning 16min",
-              "lines": [
-                "amrap 16min",
-                "8 lanes db mixed carry",
-                "10 db plank rows",
-                "12 double db hang cleans",
-                "dumbbells: 2x22,5/15kg",
-                "Danie",
-                "4 rounds + 23 (20kg db) 😅",
-                "3. December 2026, 19:24"
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-12-03/"
         }
       ]
     },
@@ -608,6 +607,21 @@
       "name": "CrossFit.com",
       "url": "https://www.crossfit.com/",
       "wods": [
+        {
+          "date": "2026-12-17",
+          "sections": [
+            {
+              "title": "Workout",
+              "lines": [
+                "Rest Day",
+                "Holiday Travel Workouts: Stay Fit Wherever You Go",
+                "Holiday travel doesn't have to put your training on hold. Pack a jump rope and pick from these 10 no-equipment and limited-equipment workouts you can do in a hotel room, a relative's backyard, or anywhere you have a little space. You'll also find tips for eating well on the road and for dropping in at a local affiliate near your destination.",
+                "View the CrossFit map"
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261217"
+        },
         {
           "date": "2026-12-16",
           "sections": [
@@ -676,9 +690,18 @@
             {
               "title": "Workout",
               "lines": [
-                "Saturday",
-                "261212",
-                "Learn the Movement â"
+                "Test 5"
+              ]
+            },
+            {
+              "title": "For time:",
+              "lines": [
+                "800-meter run",
+                "21 thrusters",
+                "21 L pull-ups",
+                "â 55-lb barbell",
+                "â 75-lb barbell",
+                "Post time to comments."
               ]
             }
           ],
@@ -792,9 +815,8 @@
             {
               "title": "Workout",
               "lines": [
-                "Sunday",
-                "261206",
-                "Hero and Tribute Workouts â"
+                "Rest Day",
+                "Complete a Hero or Girl WOD and Track Your Progress"
               ]
             }
           ],
@@ -833,21 +855,6 @@
             }
           ],
           "url": "https://www.crossfit.com/261204"
-        },
-        {
-          "date": "2026-12-03",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "Rest Day",
-                "Protein Maxxing: What the Research Actually Says",
-                "Protein coffee. Protein water. Even protein vodka. Meanwhile, longevity headlines warn that too much protein could shorten your life. So which is it? Learn what protein does in the body beyond building muscle, how much active adults really need, what the animal and observational studies can and can't tell us, and why the food your protein comes in matters as much as the grams on the label.",
-                "View the CrossFit map"
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261203"
         }
       ]
     }
