@@ -1,11 +1,50 @@
 {
-  "last_updated": "2026-12-17T10:40:43.301970",
+  "last_updated": "2026-12-18T10:09:19.269651",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-12-18",
+          "sections": [
+            {
+              "title": "warm up 4min",
+              "lines": [
+                "line drills"
+              ]
+            },
+            {
+              "title": "skill/prep 8min",
+              "lines": [
+                "complex of the day"
+              ]
+            },
+            {
+              "title": "complex 12min",
+              "lines": [
+                "find a heavy complex of",
+                "3 front squats",
+                "2 push presses",
+                "1 thruster"
+              ]
+            },
+            {
+              "title": "conditioning 14min",
+              "lines": [
+                "amrap 14min",
+                "2-4-6-8…",
+                "front squats 60/40kg",
+                "strict pull ups",
+                "(2x) v- ups",
+                "muscular endurance",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-12-18/"
+        },
         {
           "date": "2026-12-17",
           "sections": [
@@ -557,48 +596,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-12-05/"
-        },
-        {
-          "date": "2026-12-04",
-          "sections": [
-            {
-              "title": "mobility 3min",
-              "lines": [
-                "1:00 each",
-                "hamstring stretch on box",
-                "calf stretch",
-                "elbow instep rotations"
-              ]
-            },
-            {
-              "title": "warm up 4min",
-              "lines": [
-                "amrap 4min",
-                "10 good mornings",
-                "10 squat jumps",
-                "200/175m row"
-              ]
-            },
-            {
-              "title": "deadlifts 15min",
-              "lines": [
-                "3 sets",
-                "5-5-max reps @72%"
-              ]
-            },
-            {
-              "title": "benchmark conditioning 15min",
-              "lines": [
-                "\"Christine\"",
-                "3 rounds for time",
-                "500/400m row",
-                "12 deadlifts @ bodyweight",
-                "21 box jumps 60/50cm",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-12-04/"
         }
       ]
     },
@@ -607,6 +604,24 @@
       "name": "CrossFit.com",
       "url": "https://www.crossfit.com/",
       "wods": [
+        {
+          "date": "2026-12-18",
+          "sections": [
+            {
+              "title": "Workout",
+              "lines": [
+                "Complete as many rounds and reps as possible in 11 minutes of:",
+                "7 deadlifts",
+                "Handstand walk obstacle",
+                "The handstand walk obstacle is three 10-foot shuttles around three 10-lb plates.",
+                "â 225-lb barbell",
+                "â 315-lb barbell",
+                "Post your rounds and reps to the comments."
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261218"
+        },
         {
           "date": "2026-12-17",
           "sections": [
@@ -841,20 +856,6 @@
             }
           ],
           "url": "https://www.crossfit.com/261205"
-        },
-        {
-          "date": "2026-12-04",
-          "sections": [
-            {
-              "title": "5 rounds for calories of:",
-              "lines": [
-                "2-minute air bike",
-                "2-minute rest",
-                "Post total calories to comments."
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261204"
         }
       ]
     }
