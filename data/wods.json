@@ -1,11 +1,49 @@
 {
-  "last_updated": "2026-12-18T10:09:19.269651",
+  "last_updated": "2026-12-19T09:44:14.591176",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-12-19",
+          "sections": [
+            {
+              "title": "mobility 3min",
+              "lines": [
+                "1:00 each",
+                "lat stretch",
+                "instep rotations",
+                "calf stretch"
+              ]
+            },
+            {
+              "title": "warm up 6min",
+              "lines": [
+                "amrap 6min",
+                "10 scap. push ups",
+                "10 db deadlifts",
+                "10 reverse lunges",
+                "*partner is skiing"
+              ]
+            },
+            {
+              "title": "conditioning 32min",
+              "lines": [
+                "in teams of 2",
+                "amrap 32min",
+                "50/45/40cal ski",
+                "40 fat rope single unders",
+                "30 db hang clean and jerks",
+                "20 goblet reverse lunges",
+                "dumbbell: 1x22,5/15kg",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-12-19/"
+        },
         {
           "date": "2026-12-18",
           "sections": [
@@ -558,44 +596,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-12-06/"
-        },
-        {
-          "date": "2026-12-05",
-          "sections": [
-            {
-              "title": "mobility 3min",
-              "lines": [
-                "1:00 each",
-                "lat stretch",
-                "instep rotations",
-                "scorpions"
-              ]
-            },
-            {
-              "title": "warm up 5min",
-              "lines": [
-                "amrap 5min",
-                "10 prone snow angels",
-                "10 burpees",
-                "*partner is biking"
-              ]
-            },
-            {
-              "title": "conditioning 34min",
-              "lines": [
-                "in teams of 2",
-                "amrap 8-10-12min",
-                "10 synchro burpees",
-                "14 push presses 40/30kg",
-                "18 partner sit ups",
-                "22/20/18cal bike",
-                "2min rest between amraps",
-                "*pick up where you left off",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-12-05/"
         }
       ]
     },
@@ -604,6 +604,32 @@
       "name": "CrossFit.com",
       "url": "https://www.crossfit.com/",
       "wods": [
+        {
+          "date": "2026-12-19",
+          "sections": [
+            {
+              "title": "Workout",
+              "lines": [
+                "Kelly"
+              ]
+            },
+            {
+              "title": "5 rounds for time of:",
+              "lines": [
+                "400-meter run",
+                "30 box jumps",
+                "30 wall-ball shots",
+                "â 14-lb medicine ball to a 9-foot target and a 20-inch box",
+                "â 20-lb medicine ball to a 10-foot target and a 24-inch box",
+                "Compare to",
+                "260410",
+                ".",
+                "Post time to comments."
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261219"
+        },
         {
           "date": "2026-12-18",
           "sections": [
@@ -836,26 +862,6 @@
             }
           ],
           "url": "https://www.crossfit.com/261206"
-        },
-        {
-          "date": "2026-12-05",
-          "sections": [
-            {
-              "title": "For time:",
-              "lines": [
-                "21 hang squat cleans, weight 1",
-                "21 pull-ups",
-                "15 hang squat cleans, weight 2",
-                "15 chest-to-bar pull-ups",
-                "9 hang squat cleans, weight 3",
-                "9 bar muscle-ups",
-                "â 65/95/115-lb barbell",
-                "â 95/135/165-lb barbell",
-                "Post time to comments."
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261205"
         }
       ]
     }
