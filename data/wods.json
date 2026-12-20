@@ -1,11 +1,24 @@
 {
-  "last_updated": "2026-12-19T09:44:14.591176",
+  "last_updated": "2026-12-20T09:48:59.919343",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-12-20",
+          "sections": [
+            {
+              "title": "WOD Marathon 2026",
+              "lines": [
+                "10:00-13:30 Uhr",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-12-20/"
+        },
         {
           "date": "2026-12-19",
           "sections": [
@@ -555,47 +568,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-12-07/"
-        },
-        {
-          "date": "2026-12-06",
-          "sections": [
-            {
-              "title": "mobility 3min",
-              "lines": [
-                "1:00 each",
-                "hand walk",
-                "crab stretch",
-                "instep rotation"
-              ]
-            },
-            {
-              "title": "warm up 6min",
-              "lines": [
-                "30sec on / 15sec off x2 rounds",
-                "1. air squats",
-                "2. row",
-                "3. scap. push ups",
-                "4. kb deadlifts"
-              ]
-            },
-            {
-              "title": "conditioning 35min",
-              "lines": [
-                "emom 35min (7 rounds)",
-                "1. 30-50sec (weighted) wall sit",
-                "2. 10-15cal row",
-                "3. 5-8 strict ring dips",
-                "4. 14-18 kb swings",
-                "5. rest",
-                "Sunday Endurance for Open Gym",
-                "8 sets row",
-                "400m rpe 7,5-8,5",
-                "100m recovery pace",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-12-06/"
         }
       ]
     },
@@ -604,6 +576,21 @@
       "name": "CrossFit.com",
       "url": "https://www.crossfit.com/",
       "wods": [
+        {
+          "date": "2026-12-20",
+          "sections": [
+            {
+              "title": "Workout",
+              "lines": [
+                "Rest Day",
+                "5 Kettlebell Drills You Can Do Almost Anywhere",
+                "Holiday travel can throw off your routine, but you don't need a full gym to get a good workout. Many hotel gyms, garages, and relatives' basements have at least one kettlebell, and if they don't, a single dumbbell will work. The harder part is knowing what to do with it. Jeff Martone, one of the most respected kettlebell coaches in the CrossFit community, has five drills that turn one piece of equipment into a full training session. They build strength, coordination, and grip, take little space, and fit into a busy holiday schedule. Grab whatever bell you can find and give them a try before your next family dinner.",
+                "View the CrossFit map"
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261220"
+        },
         {
           "date": "2026-12-19",
           "sections": [
@@ -849,19 +836,6 @@
             }
           ],
           "url": "https://www.crossfit.com/261207"
-        },
-        {
-          "date": "2026-12-06",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "Rest Day",
-                "Complete a Hero or Girl WOD and Track Your Progress"
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261206"
         }
       ]
     }
