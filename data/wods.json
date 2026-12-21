@@ -1,11 +1,56 @@
 {
-  "last_updated": "2026-12-20T09:48:59.919343",
+  "last_updated": "2026-12-21T11:19:11.825347",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-12-21",
+          "sections": [
+            {
+              "title": "mobility 4min",
+              "lines": [
+                "1:00 each",
+                "hand walk",
+                "lying hip cross over",
+                "lat stretch",
+                "calf stretch"
+              ]
+            },
+            {
+              "title": "warm up 4min",
+              "lines": [
+                "amrap 4min",
+                "10 straight leg sit ups",
+                "10 good mornings",
+                "10 squat jumps"
+              ]
+            },
+            {
+              "title": "conditioning 17min",
+              "lines": [
+                "for time",
+                "5 rounds",
+                "21 box jumps 60/50cm",
+                "15 toes to bar",
+                "9 deadlifts 110/90kg",
+                "aerobic power & muscular endurance"
+              ]
+            },
+            {
+              "title": "arms & shoulders 5min",
+              "lines": [
+                "40sec on / 15sec off x 6 rounds",
+                "1. max handstand hold",
+                "2. max biceps curls",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-12-21/"
+        },
         {
           "date": "2026-12-20",
           "sections": [
@@ -524,50 +569,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-12-08/"
-        },
-        {
-          "date": "2026-12-07",
-          "sections": [
-            {
-              "title": "mobility 4min",
-              "lines": [
-                "samson stretch",
-                "sumo squat stretch",
-                "lat stretch",
-                "calf stretch"
-              ]
-            },
-            {
-              "title": "warm up 4min",
-              "lines": [
-                "amrap 4min",
-                "10 elbow rotations",
-                "10 air squats",
-                "20 single unders"
-              ]
-            },
-            {
-              "title": "front squat 14min",
-              "lines": [
-                "find a heavy set of",
-                "8 front squats"
-              ]
-            },
-            {
-              "title": "conditioning 15min",
-              "lines": [
-                "amrap 3min x 4 rounds",
-                "70 double unders",
-                "12 thrusters 40/30kg",
-                "max toes to bar",
-                "1min rest between amraps",
-                "score: total toes to bar",
-                "aerobic power & muscular endurance",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-12-07/"
         }
       ]
     },
@@ -576,6 +577,23 @@
       "name": "CrossFit.com",
       "url": "https://www.crossfit.com/",
       "wods": [
+        {
+          "date": "2026-12-21",
+          "sections": [
+            {
+              "title": "10 rounds for time of:",
+              "lines": [
+                "25 double-unders",
+                "5 box jumps",
+                "1 legless rope climb to 15 feet",
+                "â 24-inch box",
+                "â 30-inch box",
+                "Post time to comments."
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261221"
+        },
         {
           "date": "2026-12-20",
           "sections": [
@@ -812,30 +830,6 @@
             }
           ],
           "url": "https://www.crossfit.com/261208"
-        },
-        {
-          "date": "2026-12-07",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "The countdown continues: The 2027 CrossFit Open starts in 72 days. Today we launch",
-                "âHow Fit Are You?â",
-                "week, based on the April 2003 CrossFit Journal article of the same name. Its five tests set a simple standard: Score highest across all of them, and you can claim to be one of the fittest people on the planet.",
-                "All week on CrossFit.com, weâll bring those tests to you. Some of you will make Saturdayâs leaderboard, and many wonât. Either way, what matters most is what the tests reveal about your strengths and weaknesses. Pick one or two weaknesses and spend the next few months building capacity there. When the tests return, youâll see how far youâve come.",
-                "Test 1"
-              ]
-            },
-            {
-              "title": "1 set for load and reps of:",
-              "lines": [
-                "1-rep-max bench press",
-                "Max set of pull-ups",
-                "Post score to comments."
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261207"
         }
       ]
     }
