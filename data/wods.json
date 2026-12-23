@@ -1,11 +1,52 @@
 {
-  "last_updated": "2026-12-22T10:54:08.475996",
+  "last_updated": "2026-12-23T11:01:44.168410",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-12-23",
+          "sections": [
+            {
+              "title": "warm up 4min",
+              "lines": [
+                "line drills"
+              ]
+            },
+            {
+              "title": "hang power snatch 10min",
+              "lines": [
+                "find a heavy set of 4",
+                "hang power snatches",
+                "explosive power"
+              ]
+            },
+            {
+              "title": "conditioning 17min",
+              "lines": [
+                "for time",
+                "3 rounds",
+                "9 hang power snatches 35/25kg",
+                "9 burpees over the bar",
+                "100 double unders",
+                "3 rounds",
+                "6 hang power snatches",
+                "6 burpees over the bar",
+                "100 double unders",
+                "3 rounds",
+                "3 hang power snatches",
+                "3 burpees over the bar",
+                "100 double unders",
+                "rx+: 40/30kg",
+                "aerobic power & muscular endurance",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-12-23/"
+        },
         {
           "date": "2026-12-22",
           "sections": [
@@ -519,50 +560,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-12-10/"
-        },
-        {
-          "date": "2026-12-09",
-          "sections": [
-            {
-              "title": "mobility 4min",
-              "lines": [
-                "1:00 each",
-                "calf stretch",
-                "lat stretch",
-                "scorpions",
-                "thoracic rotation"
-              ]
-            },
-            {
-              "title": "warm up 6min",
-              "lines": [
-                "40sec on / 20sec off x 6",
-                "1. shoulder taps (push up position)",
-                "2. row",
-                "3. squat jumps"
-              ]
-            },
-            {
-              "title": "strict press 13min",
-              "lines": [
-                "find a heavy set of",
-                "8 strict presses"
-              ]
-            },
-            {
-              "title": "conditioning 17min",
-              "lines": [
-                "amrap 7-5-3min",
-                "20 box jumps",
-                "15/12cal row",
-                "5 wall walks",
-                "1min rest between amraps",
-                "*pick up where you left off",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-12-09/"
         }
       ]
     },
@@ -571,6 +568,24 @@
       "name": "CrossFit.com",
       "url": "https://www.crossfit.com/",
       "wods": [
+        {
+          "date": "2026-12-23",
+          "sections": [
+            {
+              "title": "On a 2-minute clock, complete:",
+              "lines": [
+                "10 shuttle runs",
+                "In the remaining time, complete as many back squats as possible",
+                "One shuttle run is 25 feet down and 25 feet back.",
+                "Rest 2 minutes between rounds.",
+                "â 155-lb barbell",
+                "â 225-lb barbell",
+                "Post reps to comments."
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261223"
+        },
         {
           "date": "2026-12-22",
           "sections": [
@@ -628,21 +643,40 @@
             {
               "title": "Workout",
               "lines": [
-                "Kelly"
+                "Saturday",
+                "261219",
+                "Drill the Movement â",
+                "Sort",
+                "Newest",
+                "Oldest",
+                "Thomas Streck"
               ]
             },
             {
-              "title": "5 rounds for time of:",
+              "title": "Rx 40:38",
               "lines": [
-                "400-meter run",
-                "30 box jumps",
-                "30 wall-ball shots",
-                "â 14-lb medicine ball to a 9-foot target and a 20-inch box",
-                "â 20-lb medicine ball to a 10-foot target and a 24-inch box",
-                "Compare to",
-                "260410",
-                ".",
-                "Post time to comments."
+                "Reply",
+                "Share",
+                "Comment URL copied!",
+                "Comment URL copied!",
+                "Print",
+                "Az Native"
+              ]
+            },
+            {
+              "title": "23:03 scaled at the Ridge.",
+              "lines": [
+                "3 rounds",
+                "400m run",
+                "30 BJ 20â",
+                "30 DB PP 35âs",
+                "Good one.",
+                "Reply",
+                "Share",
+                "Comment URL copied!",
+                "Comment URL copied!",
+                "Print",
+                "Caitlin Nagy"
               ]
             }
           ],
@@ -654,13 +688,19 @@
             {
               "title": "Workout",
               "lines": [
-                "Complete as many rounds and reps as possible in 11 minutes of:",
-                "7 deadlifts",
-                "Handstand walk obstacle",
-                "The handstand walk obstacle is three 10-foot shuttles around three 10-lb plates.",
-                "â 225-lb barbell",
-                "â 315-lb barbell",
-                "Post your rounds and reps to the comments."
+                "Friday",
+                "261218",
+                "Learn the Movement â",
+                "Sort",
+                "Newest",
+                "Oldest",
+                "Aleksandr Sneg"
+              ]
+            },
+            {
+              "title": "Commented on: 261218",
+              "lines": [
+                "M 52/180cm/75kg"
               ]
             }
           ],
@@ -672,10 +712,77 @@
             {
               "title": "Workout",
               "lines": [
-                "Rest Day",
-                "Holiday Travel Workouts: Stay Fit Wherever You Go",
-                "Holiday travel doesn't have to put your training on hold. Pack a jump rope and pick from these 10 no-equipment and limited-equipment workouts you can do in a hotel room, a relative's backyard, or anywhere you have a little space. You'll also find tips for eating well on the road and for dropping in at a local affiliate near your destination.",
-                "View the CrossFit map"
+                "Thursday",
+                "261217",
+                "Read More â",
+                "Sort",
+                "Newest",
+                "Oldest",
+                "James Gentile"
+              ]
+            },
+            {
+              "title": "Commented on: 261217",
+              "lines": [
+                "HERO Thursday's.",
+                "Alexander"
+              ]
+            },
+            {
+              "title": "5 rounds for time of:",
+              "lines": [
+                "31 back squats",
+                "12 power cleans",
+                "â 95-lb back squat, 125-lb power clean",
+                "â 135-lb back squat, 185-lb power clean"
+              ]
+            },
+            {
+              "title": "31:52.",
+              "lines": [
+                "My posterior chain is destroyed. That many power cleans at that load will do that to a man. RIP Staff Sergent Alexander Povilaitis.",
+                "About Alexander",
+                "Staff Sgt. Alexander G. Povilaitis, 47, of Dawsonville, Gerogia, assigned to the 570th Sapper Company, 14th Engineer Battalion, 555th Brigade, was killed in action on May 31, 2012, in Kandahar Province, Afghanistan, when enemy forces attacked his vehicle with an improvised explosive device. He is survived by his wife, Kimberly; and two sons, Alexander Blaine and Danny. First posted May 25, 2014.",
+                "Reply",
+                "Share",
+                "Comment URL copied!",
+                "Comment URL copied!",
+                "Print",
+                "Eliott Gagnon"
+              ]
+            },
+            {
+              "title": "Commented on: 261217",
+              "lines": [
+                "Biggest CrossFit fan on the planet right here but guys, use real photos come on!",
+                "Reply",
+                "Share",
+                "Comment URL copied!",
+                "Comment URL copied!",
+                "Print",
+                "bob teixeira"
+              ]
+            },
+            {
+              "title": "Commented on: 261217",
+              "lines": [
+                "Made up yesterday. Results there.",
+                "Reply",
+                "Share",
+                "Comment URL copied!",
+                "Comment URL copied!",
+                "Print",
+                "Lincoln Kerger"
+              ]
+            },
+            {
+              "title": "December 17th, 2026 at 11:59 pm",
+              "lines": [
+                "Well done on that, Bob!",
+                "Share",
+                "Comment URL copied!",
+                "Comment URL copied!",
+                "Print"
               ]
             }
           ],
@@ -700,12 +807,9 @@
             {
               "title": "Workout",
               "lines": [
-                "Complete as many rounds and reps as possible in 8 minutes of:",
-                "3 hang power cleans",
-                "6 bar muscle-ups",
-                "â 155-lb barbell",
-                "â 225-lb barbell",
-                "Post reps to comments."
+                "Tuesday",
+                "261215",
+                "Course Photos â"
               ]
             }
           ],
@@ -715,14 +819,15 @@
           "date": "2026-12-14",
           "sections": [
             {
-              "title": "3 rounds for time of:",
+              "title": "Workout",
               "lines": [
-                "500-meter row",
-                "50 air squats",
-                "25 push presses",
-                "â 65-lb barbell",
-                "â 95-lb barbell",
-                "Post time to comments."
+                "Monday",
+                "261214",
+                "Learn the Movement â",
+                "Sort",
+                "Newest",
+                "Oldest",
+                "Shannon Yates"
               ]
             }
           ],
@@ -734,10 +839,43 @@
             {
               "title": "Workout",
               "lines": [
-                "Rest Day",
-                "How to Set a Fitness Goal You Can Measure and Achieve",
-                "Every January, thousands of people set the same goal: âget in better shape.â By March, most canât say whether theyâre making progress. Learn how to set a specific, challenging goal you can measure, pair it with habits and if-then plans that hold up on low-motivation days, and use benchmark workouts like Cindy to know for certain whether youâre getting fitter.",
-                "View the CrossFit map"
+                "Sunday",
+                "261213",
+                "Read More â",
+                "Sort",
+                "Newest",
+                "Oldest",
+                "Lincoln Kerger"
+              ]
+            },
+            {
+              "title": "Commented on: 261213",
+              "lines": [
+                "Pretty much copied Jim's workout version of Test 4 from 261211",
+                "5 rep deadlift followed by max rep push lifts:",
+                "245#/17 Deficit Piked Pushups (feet on 30\" box, 6\" pushup bars used as paralettes)",
+                "265/20 Ring Dips",
+                "275/30 Pushups",
+                "265/17 RD",
+                "245/12 DPPU",
+                "Did an extra set of 5 DL and 3 RD, and 5 DL and 5 DPPU after to match pushing reps, and a 600m run to evaluate the right hammy afterward. Like Jim, 1RM is a no-go these days but still wanted to get the movement work in, though I did enough HSPU for Mary to know where I'm at with those. Yesterday I was feeling mentally wrecked, so I just did some yoga and other stretching in the garage.",
+                "Reply",
+                "Share",
+                "Comment URL copied!",
+                "Comment URL copied!",
+                "Print",
+                "ahmed zair"
+              ]
+            },
+            {
+              "title": "Commented on: 261213",
+              "lines": [
+                "crossfitt",
+                "Reply",
+                "Share",
+                "Comment URL copied!",
+                "Comment URL copied!",
+                "Print"
               ]
             }
           ],
@@ -785,44 +923,6 @@
             }
           ],
           "url": "https://www.crossfit.com/261211"
-        },
-        {
-          "date": "2026-12-10",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "Rest Day",
-                "Your Resolution Isn't the Problem: How To Make It Stick",
-                "Every January, the naysayers say resolutions donât work. The research says otherwise. Learn what the studies really show about New Yearâs resolutions, why the first month is the hardest, why a new habit takes closer to 66 days than 21, and five simple ways to make your fitness resolution stick through the toughest stretch.",
-                "View the CrossFit map"
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261210"
-        },
-        {
-          "date": "2026-12-09",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "Test 3"
-              ]
-            },
-            {
-              "title": "8 rounds of:",
-              "lines": [
-                "20 seconds of air squats",
-                "10 seconds of rest",
-                "Followed immediately by ...",
-                "As many reps as possible in 4 minutes of:",
-                "Muscle-ups",
-                "Post score to comments."
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261209"
         }
       ]
     }
