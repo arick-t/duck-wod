@@ -1,11 +1,26 @@
 {
-  "last_updated": "2026-12-23T11:01:44.168410",
+  "last_updated": "2026-12-24T11:01:45.797457",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-12-24",
+          "sections": [
+            {
+              "title": "Workout",
+              "lines": [
+                "Frohe Weihnachten wünscht das Team von myleo",
+                "Next Classes: 26.12.26",
+                "10:00-13:00 Uhr",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-12-24/"
+        },
         {
           "date": "2026-12-23",
           "sections": [
@@ -515,51 +530,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-12-11/"
-        },
-        {
-          "date": "2026-12-10",
-          "sections": [
-            {
-              "title": "warm up 4 min",
-              "lines": [
-                "line drills"
-              ]
-            },
-            {
-              "title": "pull up prep 6min",
-              "lines": [
-                "1. hollow hold",
-                "2. arch hold",
-                "3. scap. pull up"
-              ]
-            },
-            {
-              "title": "chin up 12min",
-              "lines": [
-                "3 sets",
-                "7-5-3",
-                "chin ups",
-                "(build in weight)"
-              ]
-            },
-            {
-              "title": "conditioning 13min",
-              "lines": [
-                "for time",
-                "50 sit ups",
-                "30 pull ups",
-                "40 sit ups",
-                "20 pull ups",
-                "30 sit ups",
-                "10 pull ups",
-                "20 sit ups",
-                "5 pull ups",
-                "rx+: chest to bar pull ups",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-12-10/"
         }
       ]
     },
@@ -568,6 +538,22 @@
       "name": "CrossFit.com",
       "url": "https://www.crossfit.com/",
       "wods": [
+        {
+          "date": "2026-12-24",
+          "sections": [
+            {
+              "title": "Workout",
+              "lines": [
+                "Rest Day",
+                "Donât Forget This During the Holidays",
+                "When work slows down over the holidays, put the extra time toward your sleep. Quieter days give you room to go to bed earlier, skip the alarm, and get back into a steady routine, so your body is recovered and ready for harder training in the new year. In \"Sleeping for Performance,\" Martin Rawls-Meehan explains how sleep helps your body recover from training and lock in the movements you practiced that day. He also gives practical steps for sleeping better tonight. Read the full article and start the new year rested and ready to work.",
+                "Read the Article",
+                "View the CrossFit map"
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261224"
+        },
         {
           "date": "2026-12-23",
           "sections": [
@@ -643,40 +629,21 @@
             {
               "title": "Workout",
               "lines": [
-                "Saturday",
-                "261219",
-                "Drill the Movement â",
-                "Sort",
-                "Newest",
-                "Oldest",
-                "Thomas Streck"
+                "Kelly"
               ]
             },
             {
-              "title": "Rx 40:38",
+              "title": "5 rounds for time of:",
               "lines": [
-                "Reply",
-                "Share",
-                "Comment URL copied!",
-                "Comment URL copied!",
-                "Print",
-                "Az Native"
-              ]
-            },
-            {
-              "title": "23:03 scaled at the Ridge.",
-              "lines": [
-                "3 rounds",
-                "400m run",
-                "30 BJ 20â",
-                "30 DB PP 35âs",
-                "Good one.",
-                "Reply",
-                "Share",
-                "Comment URL copied!",
-                "Comment URL copied!",
-                "Print",
-                "Caitlin Nagy"
+                "400-meter run",
+                "30 box jumps",
+                "30 wall-ball shots",
+                "â 14-lb medicine ball to a 9-foot target and a 20-inch box",
+                "â 20-lb medicine ball to a 10-foot target and a 24-inch box",
+                "Compare to",
+                "260410",
+                ".",
+                "Post time to comments."
               ]
             }
           ],
@@ -688,105 +655,17 @@
             {
               "title": "Workout",
               "lines": [
-                "Friday",
-                "261218",
-                "Learn the Movement â",
-                "Sort",
-                "Newest",
-                "Oldest",
-                "Aleksandr Sneg"
-              ]
-            },
-            {
-              "title": "Commented on: 261218",
-              "lines": [
-                "M 52/180cm/75kg"
+                "Complete as many rounds and reps as possible in 11 minutes of:",
+                "7 deadlifts",
+                "Handstand walk obstacle",
+                "The handstand walk obstacle is three 10-foot shuttles around three 10-lb plates.",
+                "â 225-lb barbell",
+                "â 315-lb barbell",
+                "Post your rounds and reps to the comments."
               ]
             }
           ],
           "url": "https://www.crossfit.com/261218"
-        },
-        {
-          "date": "2026-12-17",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "Thursday",
-                "261217",
-                "Read More â",
-                "Sort",
-                "Newest",
-                "Oldest",
-                "James Gentile"
-              ]
-            },
-            {
-              "title": "Commented on: 261217",
-              "lines": [
-                "HERO Thursday's.",
-                "Alexander"
-              ]
-            },
-            {
-              "title": "5 rounds for time of:",
-              "lines": [
-                "31 back squats",
-                "12 power cleans",
-                "â 95-lb back squat, 125-lb power clean",
-                "â 135-lb back squat, 185-lb power clean"
-              ]
-            },
-            {
-              "title": "31:52.",
-              "lines": [
-                "My posterior chain is destroyed. That many power cleans at that load will do that to a man. RIP Staff Sergent Alexander Povilaitis.",
-                "About Alexander",
-                "Staff Sgt. Alexander G. Povilaitis, 47, of Dawsonville, Gerogia, assigned to the 570th Sapper Company, 14th Engineer Battalion, 555th Brigade, was killed in action on May 31, 2012, in Kandahar Province, Afghanistan, when enemy forces attacked his vehicle with an improvised explosive device. He is survived by his wife, Kimberly; and two sons, Alexander Blaine and Danny. First posted May 25, 2014.",
-                "Reply",
-                "Share",
-                "Comment URL copied!",
-                "Comment URL copied!",
-                "Print",
-                "Eliott Gagnon"
-              ]
-            },
-            {
-              "title": "Commented on: 261217",
-              "lines": [
-                "Biggest CrossFit fan on the planet right here but guys, use real photos come on!",
-                "Reply",
-                "Share",
-                "Comment URL copied!",
-                "Comment URL copied!",
-                "Print",
-                "bob teixeira"
-              ]
-            },
-            {
-              "title": "Commented on: 261217",
-              "lines": [
-                "Made up yesterday. Results there.",
-                "Reply",
-                "Share",
-                "Comment URL copied!",
-                "Comment URL copied!",
-                "Print",
-                "Lincoln Kerger"
-              ]
-            },
-            {
-              "title": "December 17th, 2026 at 11:59 pm",
-              "lines": [
-                "Well done on that, Bob!",
-                "Share",
-                "Comment URL copied!",
-                "Comment URL copied!",
-                "Print"
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261217"
         },
         {
           "date": "2026-12-16",
@@ -807,9 +686,12 @@
             {
               "title": "Workout",
               "lines": [
-                "Tuesday",
-                "261215",
-                "Course Photos â"
+                "Complete as many rounds and reps as possible in 8 minutes of:",
+                "3 hang power cleans",
+                "6 bar muscle-ups",
+                "â 155-lb barbell",
+                "â 225-lb barbell",
+                "Post reps to comments."
               ]
             }
           ],
@@ -819,15 +701,14 @@
           "date": "2026-12-14",
           "sections": [
             {
-              "title": "Workout",
+              "title": "3 rounds for time of:",
               "lines": [
-                "Monday",
-                "261214",
-                "Learn the Movement â",
-                "Sort",
-                "Newest",
-                "Oldest",
-                "Shannon Yates"
+                "500-meter row",
+                "50 air squats",
+                "25 push presses",
+                "â 65-lb barbell",
+                "â 95-lb barbell",
+                "Post time to comments."
               ]
             }
           ],
@@ -839,43 +720,10 @@
             {
               "title": "Workout",
               "lines": [
-                "Sunday",
-                "261213",
-                "Read More â",
-                "Sort",
-                "Newest",
-                "Oldest",
-                "Lincoln Kerger"
-              ]
-            },
-            {
-              "title": "Commented on: 261213",
-              "lines": [
-                "Pretty much copied Jim's workout version of Test 4 from 261211",
-                "5 rep deadlift followed by max rep push lifts:",
-                "245#/17 Deficit Piked Pushups (feet on 30\" box, 6\" pushup bars used as paralettes)",
-                "265/20 Ring Dips",
-                "275/30 Pushups",
-                "265/17 RD",
-                "245/12 DPPU",
-                "Did an extra set of 5 DL and 3 RD, and 5 DL and 5 DPPU after to match pushing reps, and a 600m run to evaluate the right hammy afterward. Like Jim, 1RM is a no-go these days but still wanted to get the movement work in, though I did enough HSPU for Mary to know where I'm at with those. Yesterday I was feeling mentally wrecked, so I just did some yoga and other stretching in the garage.",
-                "Reply",
-                "Share",
-                "Comment URL copied!",
-                "Comment URL copied!",
-                "Print",
-                "ahmed zair"
-              ]
-            },
-            {
-              "title": "Commented on: 261213",
-              "lines": [
-                "crossfitt",
-                "Reply",
-                "Share",
-                "Comment URL copied!",
-                "Comment URL copied!",
-                "Print"
+                "Rest Day",
+                "How to Set a Fitness Goal You Can Measure and Achieve",
+                "Every January, thousands of people set the same goal: âget in better shape.â By March, most canât say whether theyâre making progress. Learn how to set a specific, challenging goal you can measure, pair it with habits and if-then plans that hold up on low-motivation days, and use benchmark workouts like Cindy to know for certain whether youâre getting fitter.",
+                "View the CrossFit map"
               ]
             }
           ],
