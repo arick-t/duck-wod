@@ -1,11 +1,26 @@
 {
-  "last_updated": "2026-12-24T11:01:45.797457",
+  "last_updated": "2026-12-25T11:13:14.219343",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-12-25",
+          "sections": [
+            {
+              "title": "Workout",
+              "lines": [
+                "Frohe Weihnachten wünscht das Team von myleo",
+                "Next Classes: 26.12.26",
+                "10:00-13:00 Uhr",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-12-25/"
+        },
         {
           "date": "2026-12-24",
           "sections": [
@@ -487,49 +502,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-12-12/"
-        },
-        {
-          "date": "2026-12-11",
-          "sections": [
-            {
-              "title": "mobility 3min",
-              "lines": [
-                "1:00 each",
-                "hand walk",
-                "instep rotation",
-                "lat stretch on box"
-              ]
-            },
-            {
-              "title": "warm up 5min",
-              "lines": [
-                "on every 2:30 x 2 rounds",
-                "10 prone snow angels",
-                "10 good mornings",
-                "10 box step ups",
-                "*remaining time bike/ski"
-              ]
-            },
-            {
-              "title": "deadlift 14min",
-              "lines": [
-                "find a heavy set of",
-                "8 deadlifts"
-              ]
-            },
-            {
-              "title": "conditioning 20min",
-              "lines": [
-                "amrap 20min",
-                "8 devil presses",
-                "16 db box step ups 60/50cm",
-                "24/20cal bike/ski",
-                "dumbbell: 1x 22,5/15kg",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-12-11/"
         }
       ]
     },
@@ -538,6 +510,39 @@
       "name": "CrossFit.com",
       "url": "https://www.crossfit.com/",
       "wods": [
+        {
+          "date": "2026-12-25",
+          "sections": [
+            {
+              "title": "Workout",
+              "lines": [
+                "The 12 Days of CrossFit",
+                "12 rounds for time, starting with 1 and adding a movement each round:",
+                "1 wall walk",
+                "2 candlesticks",
+                "3 burpees",
+                "4 push-ups",
+                "5 walking lunges",
+                "6 air squats",
+                "7 sit-ups",
+                "8 jumping squats",
+                "9 jumping lunges",
+                "10 broad jumps",
+                "11 handstand push-ups",
+                "12 single-leg squats",
+                "Complete the workout like the \"12 Days of Christmas\" song. In Round 1, complete 1 wall walk. In Round 2, complete 2 candlesticks, then 1 wall walk. In Round 3, complete 3 burpees, 2 candlesticks, then 1 wall walk. Continue adding a new movement each round.",
+                "-OR-",
+                "Hero workout of your choice.",
+                "Review the list of Heroes",
+                "and honor one with an all-out effort.",
+                "Post your choice of workout and result to comments.",
+                "Compare to",
+                "251224."
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261225"
+        },
         {
           "date": "2026-12-24",
           "sections": [
@@ -668,6 +673,21 @@
           "url": "https://www.crossfit.com/261218"
         },
         {
+          "date": "2026-12-17",
+          "sections": [
+            {
+              "title": "Workout",
+              "lines": [
+                "Rest Day",
+                "Holiday Travel Workouts: Stay Fit Wherever You Go",
+                "Holiday travel doesn't have to put your training on hold. Pack a jump rope and pick from these 10 no-equipment and limited-equipment workouts you can do in a hotel room, a relative's backyard, or anywhere you have a little space. You'll also find tips for eating well on the road and for dropping in at a local affiliate near your destination.",
+                "View the CrossFit map"
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261217"
+        },
+        {
           "date": "2026-12-16",
           "sections": [
             {
@@ -751,26 +771,6 @@
             }
           ],
           "url": "https://www.crossfit.com/261212"
-        },
-        {
-          "date": "2026-12-11",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "Test 4"
-              ]
-            },
-            {
-              "title": "1 set for load and reps of:",
-              "lines": [
-                "1-rep-max deadlift",
-                "Max set of deficit handstand push-ups",
-                "Post score to comments."
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261211"
         }
       ]
     }
