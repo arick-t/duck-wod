@@ -1,11 +1,54 @@
 {
-  "last_updated": "2026-12-25T11:13:14.219343",
+  "last_updated": "2026-12-26T10:42:24.785824",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-12-26",
+          "sections": [
+            {
+              "title": "mobility 3min",
+              "lines": [
+                "1:00 each",
+                "lat stretch",
+                "instep rotations",
+                "sumo squat stretch"
+              ]
+            },
+            {
+              "title": "warm up 6min",
+              "lines": [
+                "amrap 6min",
+                "10 prone snow angels",
+                "10 air squats",
+                "10 ring rows",
+                "*partner is rowing"
+              ]
+            },
+            {
+              "title": "conditioning 32min",
+              "lines": [
+                "Christmas 2026",
+                "in teams of 2",
+                "for time",
+                "buy in 2026m row",
+                "into",
+                "10 rounds",
+                "26 wall balls",
+                "12 pull ups",
+                "26 sit ups",
+                "into",
+                "buy out",
+                "2027m row",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-12-26/"
+        },
         {
           "date": "2026-12-25",
           "sections": [
@@ -465,43 +508,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-12-13/"
-        },
-        {
-          "date": "2026-12-12",
-          "sections": [
-            {
-              "title": "mobility 3min",
-              "lines": [
-                "1:00 each",
-                "lat stretch",
-                "instep rotations",
-                "sumo squat stretch"
-              ]
-            },
-            {
-              "title": "warm up 6min",
-              "lines": [
-                "amrap 6min",
-                "10 scap. push ups",
-                "10 medball squats",
-                "10 ring rows",
-                "*partner is rowing"
-              ]
-            },
-            {
-              "title": "conditioning 32min",
-              "lines": [
-                "in teams of 2",
-                "for time",
-                "6 rounds",
-                "44 wall balls 20/14lbs",
-                "24/22/20cal row",
-                "14 strict pull ups",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-12-12/"
         }
       ]
     },
@@ -510,6 +516,21 @@
       "name": "CrossFit.com",
       "url": "https://www.crossfit.com/",
       "wods": [
+        {
+          "date": "2026-12-26",
+          "sections": [
+            {
+              "title": "For time:",
+              "lines": [
+                "5,000-meter run",
+                "Compare to",
+                "260627.",
+                "Post time to comments."
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261226"
+        },
         {
           "date": "2026-12-25",
           "sections": [
@@ -748,29 +769,6 @@
             }
           ],
           "url": "https://www.crossfit.com/261213"
-        },
-        {
-          "date": "2026-12-12",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "Test 5"
-              ]
-            },
-            {
-              "title": "For time:",
-              "lines": [
-                "800-meter run",
-                "21 thrusters",
-                "21 L pull-ups",
-                "â 55-lb barbell",
-                "â 75-lb barbell",
-                "Post time to comments."
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261212"
         }
       ]
     }
