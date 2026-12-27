@@ -1,11 +1,52 @@
 {
-  "last_updated": "2026-12-26T10:42:24.785824",
+  "last_updated": "2026-12-27T10:48:00.001068",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-12-27",
+          "sections": [
+            {
+              "title": "mobility 3min",
+              "lines": [
+                "1:00 each",
+                "hand walk",
+                "lat stretch",
+                "instep rotation"
+              ]
+            },
+            {
+              "title": "warm up 6min",
+              "lines": [
+                "30sec on / 15sec off x2 rounds",
+                "1. prone snow angels",
+                "2. row",
+                "3. plank hold",
+                "4. burpees"
+              ]
+            },
+            {
+              "title": "conditioning 35min",
+              "lines": [
+                "emom 35min (7 rounds)",
+                "1. 4-6 wall walks",
+                "2. 10-15cal bike",
+                "3. 12-18 alternating db snatches",
+                "4. 15-20 box jumps",
+                "5. rest",
+                "Sunday Endurance for Open Gym",
+                "10 Rounds",
+                "25/20cal bike [RPE 6 - 7]",
+                "250/200m Row [RPE 5]",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-12-27/"
+        },
         {
           "date": "2026-12-26",
           "sections": [
@@ -467,47 +508,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-12-14/"
-        },
-        {
-          "date": "2026-12-13",
-          "sections": [
-            {
-              "title": "mobility 3min",
-              "lines": [
-                "1:00 each",
-                "hand walk",
-                "lat stretch",
-                "calf stretch"
-              ]
-            },
-            {
-              "title": "warm up 6min",
-              "lines": [
-                "30sec on / 15sec off x2 rounds",
-                "1. db deadlifts",
-                "2. row",
-                "3. hollow hold",
-                "4. squat jumps"
-              ]
-            },
-            {
-              "title": "conditioning 35min",
-              "lines": [
-                "emom 35min (7 rounds)",
-                "1. 14-18 db hang snatches",
-                "2. 10-15cal row",
-                "3. 6-8 strict toes to bar",
-                "4. 15-20 box jumps",
-                "5. rest",
-                "Sunday Endurance for Open Gym",
-                "5 rounds",
-                "30/24cal bike",
-                "rest 2:00 between rounds",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-12-13/"
         }
       ]
     },
@@ -516,6 +516,22 @@
       "name": "CrossFit.com",
       "url": "https://www.crossfit.com/",
       "wods": [
+        {
+          "date": "2026-12-27",
+          "sections": [
+            {
+              "title": "Workout",
+              "lines": [
+                "Rest Day",
+                "Build a Better Engine for 2027",
+                "Intensity builds fitness, but your aerobic engine decides how long you can hold that intensity and how fast you recover between efforts. Winter is the perfect time to build it. Cold days push your training indoors onto the rower, bike, and ski erg, and a few weeks of steady aerobic work now give you a stronger base heading into the Open. This article explains what's going on inside your heart and muscles when you train at different intensities. It covers the difference between your aerobic and anaerobic thresholds and how to estimate your own with a heart rate monitor. You'll also get sample running, rowing, biking, and ski erg sessions to add to your week, from long steady efforts to threshold intervals and EMOMs. Add one session a week this winter and show up to the Open with an engine that keeps up with the rest of your fitness.",
+                "Read the Article",
+                "View the CrossFit map"
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261227"
+        },
         {
           "date": "2026-12-26",
           "sections": [
@@ -655,21 +671,9 @@
             {
               "title": "Workout",
               "lines": [
-                "Kelly"
-              ]
-            },
-            {
-              "title": "5 rounds for time of:",
-              "lines": [
-                "400-meter run",
-                "30 box jumps",
-                "30 wall-ball shots",
-                "â 14-lb medicine ball to a 9-foot target and a 20-inch box",
-                "â 20-lb medicine ball to a 10-foot target and a 24-inch box",
-                "Compare to",
-                "260410",
-                ".",
-                "Post time to comments."
+                "Saturday",
+                "261219",
+                "Drill the Movement â"
               ]
             }
           ],
@@ -754,21 +758,6 @@
             }
           ],
           "url": "https://www.crossfit.com/261214"
-        },
-        {
-          "date": "2026-12-13",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "Rest Day",
-                "How to Set a Fitness Goal You Can Measure and Achieve",
-                "Every January, thousands of people set the same goal: âget in better shape.â By March, most canât say whether theyâre making progress. Learn how to set a specific, challenging goal you can measure, pair it with habits and if-then plans that hold up on low-motivation days, and use benchmark workouts like Cindy to know for certain whether youâre getting fitter.",
-                "View the CrossFit map"
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261213"
         }
       ]
     }
