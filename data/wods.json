@@ -1,11 +1,53 @@
 {
-  "last_updated": "2026-12-27T10:48:00.001068",
+  "last_updated": "2026-12-28T12:38:04.698336",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-12-28",
+          "sections": [
+            {
+              "title": "mobility 4min",
+              "lines": [
+                "1:00 each",
+                "hand walk",
+                "lying hip cross over",
+                "lat stretch",
+                "scorpions"
+              ]
+            },
+            {
+              "title": "warm up 4min",
+              "lines": [
+                "amrap 4min",
+                "10 elbow rotations",
+                "10 good mornings",
+                "10 prone snow angels"
+              ]
+            },
+            {
+              "title": "prep 8min",
+              "lines": [
+                "clean & shoulder to overhead",
+                "(find your workout weight)"
+              ]
+            },
+            {
+              "title": "conditioning 15min",
+              "lines": [
+                "emom 15min",
+                "3 power cleans",
+                "3 shoulder to overhead",
+                "score: lowest weight used",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-12-28/"
+        },
         {
           "date": "2026-12-27",
           "sections": [
@@ -465,49 +507,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-12-15/"
-        },
-        {
-          "date": "2026-12-14",
-          "sections": [
-            {
-              "title": "mobility 4min",
-              "lines": [
-                "1:00 each",
-                "samson stretch",
-                "sumo squat stretch",
-                "lat stretch",
-                "thoracic rotations"
-              ]
-            },
-            {
-              "title": "warm up 4min",
-              "lines": [
-                "amrap 4min",
-                "10 elbow rotations",
-                "10 good mornings",
-                "20sec deep squat hold"
-              ]
-            },
-            {
-              "title": "skill/prep 8min",
-              "lines": [
-                "power clean"
-              ]
-            },
-            {
-              "title": "conditioning 22min",
-              "lines": [
-                "for time",
-                "60 power cleans 60/40kg",
-                "120/100cal row",
-                "180 air squats",
-                "* partition however you’d like",
-                "aerobic capacity & muscular endurance",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-12-14/"
         }
       ]
     },
@@ -516,6 +515,26 @@
       "name": "CrossFit.com",
       "url": "https://www.crossfit.com/",
       "wods": [
+        {
+          "date": "2026-12-28",
+          "sections": [
+            {
+              "title": "3 rounds for time of:",
+              "lines": [
+                "15 thrusters",
+                "15 pull-ups",
+                "400-meter run",
+                "â 65-lb barbell",
+                "â 95-lb barbell",
+                "Compare to",
+                "260922",
+                ".",
+                "Post time to comments."
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261228"
+        },
         {
           "date": "2026-12-27",
           "sections": [
@@ -671,9 +690,21 @@
             {
               "title": "Workout",
               "lines": [
-                "Saturday",
-                "261219",
-                "Drill the Movement â"
+                "Kelly"
+              ]
+            },
+            {
+              "title": "5 rounds for time of:",
+              "lines": [
+                "400-meter run",
+                "30 box jumps",
+                "30 wall-ball shots",
+                "â 14-lb medicine ball to a 9-foot target and a 20-inch box",
+                "â 20-lb medicine ball to a 10-foot target and a 24-inch box",
+                "Compare to",
+                "260410",
+                ".",
+                "Post time to comments."
               ]
             }
           ],
@@ -731,33 +762,13 @@
             {
               "title": "Workout",
               "lines": [
-                "Complete as many rounds and reps as possible in 8 minutes of:",
-                "3 hang power cleans",
-                "6 bar muscle-ups",
-                "â 155-lb barbell",
-                "â 225-lb barbell",
-                "Post reps to comments."
+                "Tuesday",
+                "261215",
+                "Course Photos â"
               ]
             }
           ],
           "url": "https://www.crossfit.com/261215"
-        },
-        {
-          "date": "2026-12-14",
-          "sections": [
-            {
-              "title": "3 rounds for time of:",
-              "lines": [
-                "500-meter row",
-                "50 air squats",
-                "25 push presses",
-                "â 65-lb barbell",
-                "â 95-lb barbell",
-                "Post time to comments."
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261214"
         }
       ]
     }
