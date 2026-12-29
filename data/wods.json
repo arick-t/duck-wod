@@ -1,11 +1,54 @@
 {
-  "last_updated": "2026-12-28T12:38:04.698336",
+  "last_updated": "2026-12-29T11:49:21.472158",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-12-29",
+          "sections": [
+            {
+              "title": "mobility 3min",
+              "lines": [
+                "1:00 each",
+                "instep rotation",
+                "calf stretch",
+                "lat stretch"
+              ]
+            },
+            {
+              "title": "warm up 5min",
+              "lines": [
+                "on every 2:30 x 2 rounds",
+                "20 single unders",
+                "10 burpees",
+                "10 ring rows",
+                "*remaining time bike/ski"
+              ]
+            },
+            {
+              "title": "chin up 10min",
+              "lines": [
+                "find a heavy set of 6",
+                "chin ups"
+              ]
+            },
+            {
+              "title": "conditioning 24min",
+              "lines": [
+                "amrap 24min",
+                "8 burpee pull ups",
+                "16/12cal bike/ski",
+                "32 double unders",
+                "aerobic capacity & muscular endurance",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-12-29/"
+        },
         {
           "date": "2026-12-28",
           "sections": [
@@ -461,52 +504,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-12-16/"
-        },
-        {
-          "date": "2026-12-15",
-          "sections": [
-            {
-              "title": "mobility 4min",
-              "lines": [
-                "1:00 each",
-                "hand walk",
-                "calf stretch",
-                "lat stretch",
-                "scorpions"
-              ]
-            },
-            {
-              "title": "warm up 4min",
-              "lines": [
-                "amrap 4min",
-                "20 single unders",
-                "10 hanging knee raises",
-                "10 ring rows"
-              ]
-            },
-            {
-              "title": "skill/strength 10min",
-              "lines": [
-                "emom 10min",
-                "1. 1 (leg less) rope climb",
-                "2. 30sec double under practice"
-              ]
-            },
-            {
-              "title": "conditioning 14min",
-              "lines": [
-                "amrap 14min",
-                "2/1 rope climbs",
-                "8 hand release push ups",
-                "on every 2:00 (starting at 0:00)",
-                "40 double unders",
-                "*pick up where you left off",
-                "muscular endurance",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-12-15/"
         }
       ]
     },
@@ -515,6 +512,21 @@
       "name": "CrossFit.com",
       "url": "https://www.crossfit.com/",
       "wods": [
+        {
+          "date": "2026-12-29",
+          "sections": [
+            {
+              "title": "For time:",
+              "lines": [
+                "40-calorie row",
+                "200 double-unders",
+                "40-calorie row",
+                "Post time to comments."
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261229"
+        },
         {
           "date": "2026-12-28",
           "sections": [
@@ -755,20 +767,6 @@
             }
           ],
           "url": "https://www.crossfit.com/261216"
-        },
-        {
-          "date": "2026-12-15",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "Tuesday",
-                "261215",
-                "Course Photos â"
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261215"
         }
       ]
     }
