@@ -1,11 +1,43 @@
 {
-  "last_updated": "2026-12-29T11:49:21.472158",
+  "last_updated": "2026-12-30T11:25:06.021798",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-12-30",
+          "sections": [
+            {
+              "title": "warm up 4min",
+              "lines": [
+                "line drills"
+              ]
+            },
+            {
+              "title": "front squat 14min",
+              "lines": [
+                "3 sets",
+                "8 front squats @ rpe 7,5-8,5"
+              ]
+            },
+            {
+              "title": "conditioning 17min",
+              "lines": [
+                "for time",
+                "10 rounds",
+                "15 sit ups",
+                "12 db reverse lunges",
+                "9 db push ups",
+                "dumbbells: 2x22,5/15kg",
+                "aerobic power & muscular endurance",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-12-30/"
+        },
         {
           "date": "2026-12-29",
           "sections": [
@@ -462,48 +494,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-12-17/"
-        },
-        {
-          "date": "2026-12-16",
-          "sections": [
-            {
-              "title": "warm up 4min",
-              "lines": [
-                "emom 4min",
-                "1. row",
-                "2. hand walk/ samson stretch"
-              ]
-            },
-            {
-              "title": "skill/prep 8min",
-              "lines": [
-                "push jerk",
-                "& toes to bar"
-              ]
-            },
-            {
-              "title": "conditioning 16min",
-              "lines": [
-                "for time",
-                "1000/900m row",
-                "into",
-                "5 rounds",
-                "15 toes to bar",
-                "8 shoulder to overhead 60/40kg",
-                "aerobic power"
-              ]
-            },
-            {
-              "title": "leg stability 10min",
-              "lines": [
-                "40sec on / 20sec off x 10 rounds",
-                "1. wall sit march",
-                "2. deep lunge hold (20/20)",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-12-16/"
         }
       ]
     },
@@ -512,6 +502,23 @@
       "name": "CrossFit.com",
       "url": "https://www.crossfit.com/",
       "wods": [
+        {
+          "date": "2026-12-30",
+          "sections": [
+            {
+              "title": "15-12-9 reps for load and time of:",
+              "lines": [
+                "Hang power cleans",
+                "Bar-facing burpees",
+                "Use the same load for all three sets. Complete each set of hang power cleans unbroken. If you drop the bar, restart the set.",
+                "Compare to",
+                "260909.",
+                "Post load and time to comments."
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261230"
+        },
         {
           "date": "2026-12-29",
           "sections": [
@@ -548,22 +555,6 @@
           "url": "https://www.crossfit.com/261228"
         },
         {
-          "date": "2026-12-27",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "Rest Day",
-                "Build a Better Engine for 2027",
-                "Intensity builds fitness, but your aerobic engine decides how long you can hold that intensity and how fast you recover between efforts. Winter is the perfect time to build it. Cold days push your training indoors onto the rower, bike, and ski erg, and a few weeks of steady aerobic work now give you a stronger base heading into the Open. This article explains what's going on inside your heart and muscles when you train at different intensities. It covers the difference between your aerobic and anaerobic thresholds and how to estimate your own with a heart rate monitor. You'll also get sample running, rowing, biking, and ski erg sessions to add to your week, from long steady efforts to threshold intervals and EMOMs. Add one session a week this winter and show up to the Open with an engine that keeps up with the rest of your fitness.",
-                "Read the Article",
-                "View the CrossFit map"
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261227"
-        },
-        {
           "date": "2026-12-26",
           "sections": [
             {
@@ -584,28 +575,9 @@
             {
               "title": "Workout",
               "lines": [
-                "The 12 Days of CrossFit",
-                "12 rounds for time, starting with 1 and adding a movement each round:",
-                "1 wall walk",
-                "2 candlesticks",
-                "3 burpees",
-                "4 push-ups",
-                "5 walking lunges",
-                "6 air squats",
-                "7 sit-ups",
-                "8 jumping squats",
-                "9 jumping lunges",
-                "10 broad jumps",
-                "11 handstand push-ups",
-                "12 single-leg squats",
-                "Complete the workout like the \"12 Days of Christmas\" song. In Round 1, complete 1 wall walk. In Round 2, complete 2 candlesticks, then 1 wall walk. In Round 3, complete 3 burpees, 2 candlesticks, then 1 wall walk. Continue adding a new movement each round.",
-                "-OR-",
-                "Hero workout of your choice.",
-                "Review the list of Heroes",
-                "and honor one with an all-out effort.",
-                "Post your choice of workout and result to comments.",
-                "Compare to",
-                "251224."
+                "Friday",
+                "261225",
+                "Learn the Movement â"
               ]
             }
           ],
@@ -754,19 +726,6 @@
             }
           ],
           "url": "https://www.crossfit.com/261217"
-        },
-        {
-          "date": "2026-12-16",
-          "sections": [
-            {
-              "title": "For time:",
-              "lines": [
-                "350/500-calorie Echo bike",
-                "Post time to comments."
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261216"
         }
       ]
     }
