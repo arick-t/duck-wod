@@ -1,11 +1,25 @@
 {
-  "last_updated": "2026-12-30T11:25:06.021798",
+  "last_updated": "2026-12-31T11:43:54.914047",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2026-12-31",
+          "sections": [
+            {
+              "title": "Workout",
+              "lines": [
+                "OPEN GYM",
+                "10:00-13:00 Uhr",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2026-12-31/"
+        },
         {
           "date": "2026-12-30",
           "sections": [
@@ -450,50 +464,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-12-18/"
-        },
-        {
-          "date": "2026-12-17",
-          "sections": [
-            {
-              "title": "mobility 3min",
-              "lines": [
-                "1:00 each",
-                "hand walk",
-                "instep rotation",
-                "lat stretch on box"
-              ]
-            },
-            {
-              "title": "warm up 5min",
-              "lines": [
-                "on every 2:30 x 2 rounds",
-                "10 prone snow angels",
-                "10 db deadlifts",
-                "10 box step ups",
-                "*remaining time bike/ski"
-              ]
-            },
-            {
-              "title": "sumo deadlift 15min",
-              "lines": [
-                "6 sets",
-                "3 sumo deadlifts",
-                "(build in weight)"
-              ]
-            },
-            {
-              "title": "conditioning 14min",
-              "lines": [
-                "on every 3:30 x 4 rounds",
-                "10 burpee box jumps 60/50cm",
-                "15/12cal bike/ski",
-                "20 db hang snatches 22,5/15kg",
-                "score: slowest round",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-12-17/"
         }
       ]
     },
@@ -502,6 +472,20 @@
       "name": "CrossFit.com",
       "url": "https://www.crossfit.com/",
       "wods": [
+        {
+          "date": "2026-12-31",
+          "sections": [
+            {
+              "title": "Workout",
+              "lines": [
+                "Rest Day",
+                "Before you lay your head on your pillow for the last night of 2026, look back at all youâve accomplished. Count the days you trained, the lifts you PR'd, the people you shared your wins with, and the skills you got for the first time. Note the benchmark times that dropped and the changes in your sleep, energy, and health. Be honest about the setbacks too, like the injury that sidelined you or the month life got in the way, and how you came back from it. Progress is easy to forget when you're in the middle of it, but it adds up. Take 15 minutes today, write it all down, and close out 2026 knowing exactly how far you've come and get ready for all youâre about to accomplish in 2027.",
+                "View the CrossFit map"
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261231"
+        },
         {
           "date": "2026-12-30",
           "sections": [
@@ -555,6 +539,22 @@
           "url": "https://www.crossfit.com/261228"
         },
         {
+          "date": "2026-12-27",
+          "sections": [
+            {
+              "title": "Workout",
+              "lines": [
+                "Rest Day",
+                "Build a Better Engine for 2027",
+                "Intensity builds fitness, but your aerobic engine decides how long you can hold that intensity and how fast you recover between efforts. Winter is the perfect time to build it. Cold days push your training indoors onto the rower, bike, and ski erg, and a few weeks of steady aerobic work now give you a stronger base heading into the Open. This article explains what's going on inside your heart and muscles when you train at different intensities. It covers the difference between your aerobic and anaerobic thresholds and how to estimate your own with a heart rate monitor. You'll also get sample running, rowing, biking, and ski erg sessions to add to your week, from long steady efforts to threshold intervals and EMOMs. Add one session a week this winter and show up to the Open with an engine that keeps up with the rest of your fitness.",
+                "Read the Article",
+                "View the CrossFit map"
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/261227"
+        },
+        {
           "date": "2026-12-26",
           "sections": [
             {
@@ -575,9 +575,28 @@
             {
               "title": "Workout",
               "lines": [
-                "Friday",
-                "261225",
-                "Learn the Movement â"
+                "The 12 Days of CrossFit",
+                "12 rounds for time, starting with 1 and adding a movement each round:",
+                "1 wall walk",
+                "2 candlesticks",
+                "3 burpees",
+                "4 push-ups",
+                "5 walking lunges",
+                "6 air squats",
+                "7 sit-ups",
+                "8 jumping squats",
+                "9 jumping lunges",
+                "10 broad jumps",
+                "11 handstand push-ups",
+                "12 single-leg squats",
+                "Complete the workout like the \"12 Days of Christmas\" song. In Round 1, complete 1 wall walk. In Round 2, complete 2 candlesticks, then 1 wall walk. In Round 3, complete 3 burpees, 2 candlesticks, then 1 wall walk. Continue adding a new movement each round.",
+                "-OR-",
+                "Hero workout of your choice.",
+                "Review the list of Heroes",
+                "and honor one with an all-out effort.",
+                "Post your choice of workout and result to comments.",
+                "Compare to",
+                "251224."
               ]
             }
           ],
@@ -711,21 +730,6 @@
             }
           ],
           "url": "https://www.crossfit.com/261218"
-        },
-        {
-          "date": "2026-12-17",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "Rest Day",
-                "Holiday Travel Workouts: Stay Fit Wherever You Go",
-                "Holiday travel doesn't have to put your training on hold. Pack a jump rope and pick from these 10 no-equipment and limited-equipment workouts you can do in a hotel room, a relative's backyard, or anywhere you have a little space. You'll also find tips for eating well on the road and for dropping in at a local affiliate near your destination.",
-                "View the CrossFit map"
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261217"
         }
       ]
     }
