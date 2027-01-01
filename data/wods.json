@@ -1,11 +1,26 @@
 {
-  "last_updated": "2026-12-31T11:43:54.914047",
+  "last_updated": "2027-01-01T11:57:04.577964",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2027-01-01",
+          "sections": [
+            {
+              "title": "Workout",
+              "lines": [
+                "HAPPY NEW YEAR!",
+                "Next Classes 02.01.2027",
+                "09:00-13:00 Uhr",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2027-01-01/"
+        },
         {
           "date": "2026-12-31",
           "sections": [
@@ -425,45 +440,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-12-19/"
-        },
-        {
-          "date": "2026-12-18",
-          "sections": [
-            {
-              "title": "warm up 4min",
-              "lines": [
-                "line drills"
-              ]
-            },
-            {
-              "title": "skill/prep 8min",
-              "lines": [
-                "complex of the day"
-              ]
-            },
-            {
-              "title": "complex 12min",
-              "lines": [
-                "find a heavy complex of",
-                "3 front squats",
-                "2 push presses",
-                "1 thruster"
-              ]
-            },
-            {
-              "title": "conditioning 14min",
-              "lines": [
-                "amrap 14min",
-                "2-4-6-8…",
-                "front squats 60/40kg",
-                "strict pull ups",
-                "(2x) v- ups",
-                "muscular endurance",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-12-18/"
         }
       ]
     },
@@ -472,6 +448,24 @@
       "name": "CrossFit.com",
       "url": "https://www.crossfit.com/",
       "wods": [
+        {
+          "date": "2027-01-01",
+          "sections": [
+            {
+              "title": "4 rounds for time of:",
+              "lines": [
+                "25 deadlifts",
+                "25 push-ups",
+                "â 125-lb barbell",
+                "â 185-lb barbell",
+                "Compare to",
+                "261017.",
+                "Post time to comments."
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/270101"
+        },
         {
           "date": "2026-12-31",
           "sections": [
@@ -712,24 +706,6 @@
             }
           ],
           "url": "https://www.crossfit.com/261219"
-        },
-        {
-          "date": "2026-12-18",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "Complete as many rounds and reps as possible in 11 minutes of:",
-                "7 deadlifts",
-                "Handstand walk obstacle",
-                "The handstand walk obstacle is three 10-foot shuttles around three 10-lb plates.",
-                "â 225-lb barbell",
-                "â 315-lb barbell",
-                "Post your rounds and reps to the comments."
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261218"
         }
       ]
     }
