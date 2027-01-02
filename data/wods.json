@@ -1,11 +1,48 @@
 {
-  "last_updated": "2027-01-01T11:57:04.577964",
+  "last_updated": "2027-01-02T10:57:56.634644",
   "sources": [
     {
       "id": "myleo",
       "name": "myleo CrossFit",
       "url": "https://myleo.de/en/wods/",
       "wods": [
+        {
+          "date": "2027-01-02",
+          "sections": [
+            {
+              "title": "mobility 3min",
+              "lines": [
+                "1:00 each",
+                "lat stretch",
+                "instep rotations",
+                "calf stretch"
+              ]
+            },
+            {
+              "title": "warm up 6min",
+              "lines": [
+                "amrap 6min",
+                "10 prone snow angels",
+                "10 db deadlifts",
+                "10 squat jumps",
+                "*partner is biking"
+              ]
+            },
+            {
+              "title": "conditioning 30min",
+              "lines": [
+                "in teams of 2",
+                "amrap 30min",
+                "20 burpee box jumps 60/50cm",
+                "27 db hang snatches",
+                "on every 5:00 (starting at 0:00)",
+                "20/18/16cal bike",
+                "Bisher hat noch niemand einen Score veröffentlicht."
+              ]
+            }
+          ],
+          "url": "https://myleo.de/en/wods/2027-01-02/"
+        },
         {
           "date": "2027-01-01",
           "sections": [
@@ -402,44 +439,6 @@
             }
           ],
           "url": "https://myleo.de/en/wods/2026-12-20/"
-        },
-        {
-          "date": "2026-12-19",
-          "sections": [
-            {
-              "title": "mobility 3min",
-              "lines": [
-                "1:00 each",
-                "lat stretch",
-                "instep rotations",
-                "calf stretch"
-              ]
-            },
-            {
-              "title": "warm up 6min",
-              "lines": [
-                "amrap 6min",
-                "10 scap. push ups",
-                "10 db deadlifts",
-                "10 reverse lunges",
-                "*partner is skiing"
-              ]
-            },
-            {
-              "title": "conditioning 32min",
-              "lines": [
-                "in teams of 2",
-                "amrap 32min",
-                "50/45/40cal ski",
-                "40 fat rope single unders",
-                "30 db hang clean and jerks",
-                "20 goblet reverse lunges",
-                "dumbbell: 1x22,5/15kg",
-                "Bisher hat noch niemand einen Score veröffentlicht."
-              ]
-            }
-          ],
-          "url": "https://myleo.de/en/wods/2026-12-19/"
         }
       ]
     },
@@ -448,6 +447,20 @@
       "name": "CrossFit.com",
       "url": "https://www.crossfit.com/",
       "wods": [
+        {
+          "date": "2027-01-02",
+          "sections": [
+            {
+              "title": "Every 4 minutes for 5 rounds:",
+              "lines": [
+                "Air bike for sustained watts",
+                "Use the first minute to find the highest wattage you can hold for the full 60 seconds, then rest until the next round. For the last 4 rounds, bike only as long as you can stay above that first-minute wattage, then recover until the 4 minutes are up.",
+                "Post shortest time to comments."
+              ]
+            }
+          ],
+          "url": "https://www.crossfit.com/270102"
+        },
         {
           "date": "2027-01-01",
           "sections": [
@@ -680,32 +693,6 @@
             }
           ],
           "url": "https://www.crossfit.com/261220"
-        },
-        {
-          "date": "2026-12-19",
-          "sections": [
-            {
-              "title": "Workout",
-              "lines": [
-                "Kelly"
-              ]
-            },
-            {
-              "title": "5 rounds for time of:",
-              "lines": [
-                "400-meter run",
-                "30 box jumps",
-                "30 wall-ball shots",
-                "â 14-lb medicine ball to a 9-foot target and a 20-inch box",
-                "â 20-lb medicine ball to a 10-foot target and a 24-inch box",
-                "Compare to",
-                "260410",
-                ".",
-                "Post time to comments."
-              ]
-            }
-          ],
-          "url": "https://www.crossfit.com/261219"
         }
       ]
     }
